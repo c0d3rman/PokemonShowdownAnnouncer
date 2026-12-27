@@ -1,6 +1,14 @@
 // Isolated world. Only local catalogue entries can become audio URLs.
 (() => {
 	'use strict';
+	// Guzztool can also load this controller. Elect a single player across
+	// isolated worlds without sharing extension IDs or reading page state.
+	const claim = 'ps-announcer:claim';
+	if (!window.dispatchEvent(new Event(claim, {cancelable: true}))) return;
+	window.addEventListener(claim, event => {
+		if (chrome.runtime?.id) event.preventDefault();
+	});
+
 	const sessions = new WeakMap();
 	let player;
 	let muted = false;
@@ -83,16 +91,20 @@
 		}
 	}
 
+	function scan(node) {
+		const anchor = node.matches(selector) ? node : node.querySelector(selector);
+		if (!anchor) return;
+		// The new client removes all three ranges while muted.
+		const row = anchor.name === 'mute' ?
+			anchor.closest('.pad')?.querySelectorAll('p.volume')[1] : anchor.closest('p');
+		installVolume(row);
+	}
+
+	if (document.documentElement) scan(document.documentElement);
 	new MutationObserver(records => {
 		for (const record of records) {
 			for (const node of record.addedNodes) {
-				if (node.nodeType !== Node.ELEMENT_NODE) continue;
-				const anchor = node.matches(selector) ? node : node.querySelector(selector);
-				if (!anchor) continue;
-				// The new client removes all three ranges while muted.
-				const row = anchor.name === 'mute' ?
-					anchor.closest('.pad')?.querySelectorAll('p.volume')[1] : anchor.closest('p');
-				installVolume(row);
+				if (node.nodeType === Node.ELEMENT_NODE) scan(node);
 			}
 		}
 	}).observe(document, {childList: true, subtree: true});

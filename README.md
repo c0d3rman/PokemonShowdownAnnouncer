@@ -9,7 +9,7 @@ Hear the English Pokémon Stadium 2 announcer call battles on [Pokémon Showdown
 - Set the voice to **0%** for music and effects alone. Showdown’s **Mute sounds** or **Mute all** silences battle commentary immediately. Unmuting keeps your chosen level.
 - The default is **55%**. Recordings are levelled individually. Music fades down during speech and back up afterwards. The extension leaves Showdown’s saved volume and sound effects alone.
 
-Chrome may require a click on Showdown before it allows sound. If you also use Guzztool, disable Exploud’s Announcer there to avoid hearing two announcers.
+Chrome may require a click on Showdown before it allows sound. If both this extension and Guzztool 1.3 are enabled, the first announcer to load handles playback. This is normally the standalone extension. Disable one copy if you want the other’s settings to take effect.
 
 ## Install from a checkout or ZIP
 

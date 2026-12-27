@@ -3,6 +3,11 @@
 (() => {
 	'use strict';
 
+	// The standalone extension and Guzztool share this page hook.
+	const installed = Symbol.for('ps-announcer:installed');
+	if (window[installed]) return;
+	window[installed] = true;
+
 	const commands = new Set([
 		'', 'teampreview', 'start', 'gametype', 'tier', 'teamsize', 'rated', 'turn', 'upkeep',
 		'inactive', 'inactiveoff', 'move', 'cant', 'switch', 'drag', 'replace', 'detailschange',
