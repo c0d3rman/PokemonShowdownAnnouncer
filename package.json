@@ -1,0 +1,12 @@
+{
+  "name": "pokemon-showdown-announcer",
+  "private": true,
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "test": "node --test tests/*.test.js",
+    "smoke": "node tests/smoke.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Announcer settings · Pokémon Showdown</title>
+  <link rel="stylesheet" href="settings.css">
+  <script defer src="settings.js"></script>
+  <script defer src="player.js"></script>
+  <script defer src="options.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/icon48.png" width="44" height="44" alt="">
+      <div><span>Pokémon Showdown</span><h1>Stadium Announcer</h1></div>
+    </header>
+    <div class="row">
+      <label for="volume">Voice volume</label>
+      <output for="volume" id="percent"></output>
+    </div>
+    <input type="range" id="volume" min="0" max="100" step="1" disabled>
+    <label class="option">
+      <input type="checkbox" id="duck" disabled>
+      Lower music during commentary
+    </label>
+    <p>Showdown’s mute also silences the announcer. Set the voice to 0% to mute it separately.</p>
+    <footer>
+      <button id="sample" disabled>
+        <svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path fill="currentColor" d="M3 1.5v13L14 8z"/></svg>
+        Preview voice
+      </button>
+      <button id="reset" disabled>Reset defaults</button>
+    </footer>
+    <div role="alert"></div>
+  </main>
+</body>
+</html>

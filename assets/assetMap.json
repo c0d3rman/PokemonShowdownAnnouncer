@@ -1,725 +1,2430 @@
 {
-    "attack": [
-        "BANK_394_INSTR_0000_SND_0000.wav",
-        "BANK_395_INSTR_0000_SND_0000.wav",
-        "BANK_396_INSTR_0000_SND_0000.wav",
-        "BANK_397_INSTR_0000_SND_0000.wav",
-        "BANK_398_INSTR_0000_SND_0000.wav",
-        "BANK_3A1_INSTR_0000_SND_0000.wav"
-    ],
-    "attack_crit": [
-        "BANK_37B_INSTR_0000_SND_0000.wav",
-        "BANK_37C_INSTR_0000_SND_0000.wav",
-        "BANK_37D_INSTR_0000_SND_0000.wav",
-        "BANK_37E_INSTR_0000_SND_0000.wav",
-        "BANK_37F_INSTR_0000_SND_0000.wav",
-        "BANK_3B2_INSTR_0000_SND_0000.wav",
-        "BANK_3B3_INSTR_0000_SND_0000.wav",
-        "BANK_3B4_INSTR_0000_SND_0000.wav"
-    ],
-    "attack_lighthit": [
-        "BANK_38A_INSTR_0000_SND_0000.wav",
-        "BANK_38B_INSTR_0000_SND_0000.wav",
-        "BANK_38C_INSTR_0000_SND_0000.wav",
-        "BANK_399_INSTR_0000_SND_0000.wav",
-        "BANK_39A_INSTR_0000_SND_0000.wav",
-        "BANK_39B_INSTR_0000_SND_0000.wav",
-        "BANK_39C_INSTR_0000_SND_0000.wav",
-        "BANK_39D_INSTR_0000_SND_0000.wav",
-        "BANK_3A9_INSTR_0000_SND_0000.wav",
-        "BANK_3AA_INSTR_0000_SND_0000.wav",
-        "BANK_3AB_INSTR_0000_SND_0000.wav"
-    ],
-    "attack_redhealth": [
-        "BANK_3A4_INSTR_0000_SND_0000.wav",
-        "BANK_3A5_INSTR_0000_SND_0000.wav",
-        "BANK_3A6_INSTR_0000_SND_0000.wav",
-        "BANK_3A7_INSTR_0000_SND_0000.wav",
-        "BANK_3A8_INSTR_0000_SND_0000.wav"
-    ],
-    "attack_rocktype": [
-        "BANK_373_INSTR_0000_SND_0000.wav"
-    ],
-    "attack_strong": [
-        "BANK_374_INSTR_0000_SND_0000.wav",
-        "BANK_375_INSTR_0000_SND_0000.wav",
-        "BANK_376_INSTR_0000_SND_0000.wav",
-        "BANK_377_INSTR_0000_SND_0000.wav",
-        "BANK_378_INSTR_0000_SND_0000.wav",
-        "BANK_38D_INSTR_0000_SND_0000.wav",
-        "BANK_38E_INSTR_0000_SND_0000.wav",
-        "BANK_38F_INSTR_0000_SND_0000.wav",
-        "BANK_390_INSTR_0000_SND_0000.wav",
-        "BANK_391_INSTR_0000_SND_0000.wav",
-        "BANK_392_INSTR_0000_SND_0000.wav",
-        "BANK_393_INSTR_0000_SND_0000.wav",
-        "BANK_3AD_INSTR_0000_SND_0000.wav",
-        "BANK_3AE_INSTR_0000_SND_0000.wav",
-        "BANK_3AF_INSTR_0000_SND_0000.wav",
-        "BANK_3B0_INSTR_0000_SND_0000.wav",
-        "BANK_3B1_INSTR_0000_SND_0000.wav"
-    ],
-    "attack_strong_firstturn": [
-        "BANK_39E_INSTR_0000_SND_0000.wav",
-        "BANK_39F_INSTR_0000_SND_0000.wav"
-    ],
-    "attack_strong_nve": [
-        "BANK_3AC_INSTR_0000_SND_0000.wav"
-    ],
-    "battle_end": [
-        "BANK_3EA_INSTR_0000_SND_0000.wav",
-        "BANK_3EB_INSTR_0000_SND_0000.wav",
-        "BANK_3EC_INSTR_0000_SND_0000.wav"
-    ],
-    "battle_start": [
-        "anything goes.wav",
-        "battle now.wav",
-        "event battle.wav",
-        "final battle.wav",
-        "free battle.wav"
-    ],
-    "blocked": [
-        "BANK_3E5_INSTR_0000_SND_0000.wav",
-        "BANK_3E6_INSTR_0000_SND_0000.wav",
-        "BANK_3E7_INSTR_0000_SND_0000.wav",
-        "BANK_3E8_INSTR_0000_SND_0000.wav",
-        "BANK_3E9_INSTR_0000_SND_0000.wav"
-    ],
-    "disable_end": [
-        "BANK_4E4_INSTR_0000_SND_0000.wav",
-        "BANK_4E5_INSTR_0000_SND_0000.wav"
-    ],
-    "endured_hit": [
-        "BANK_53B_INSTR_0000_SND_0000.wav",
-        "BANK_53C_INSTR_0000_SND_0000.wav",
-        "BANK_549_INSTR_0000_SND_0000.wav"
-    ],
-    "fail": [
-        "BANK_3BA_INSTR_0000_SND_0000.wav",
-        "BANK_3C9_INSTR_0000_SND_0000.wav",
-        "BANK_3CA_INSTR_0000_SND_0000.wav"
-    ],
-    "fail_again": [
-        "BANK_3BB_INSTR_0000_SND_0000.wav",
-        "BANK_3CB_INSTR_0000_SND_0000.wav",
-        "BANK_3CC_INSTR_0000_SND_0000.wav"
-    ],
-    "flinch": [
-        "BANK_513_INSTR_0000_SND_0000.wav"
-    ],
-    "ko": [
-        "BANK_3A3_INSTR_0000_SND_0000.wav",
-        "BANK_409_INSTR_0000_SND_0000.wav",
-        "BANK_40A_INSTR_0000_SND_0000.wav",
-        "BANK_40B_INSTR_0000_SND_0000.wav",
-        "BANK_40C_INSTR_0000_SND_0000.wav",
-        "BANK_40D_INSTR_0000_SND_0000.wav",
-        "BANK_40E_INSTR_0000_SND_0000.wav",
-        "BANK_40F_INSTR_0000_SND_0000.wav"
-    ],
-    "ko_double": [
-        "BANK_41D_INSTR_0000_SND_0000.wav",
-        "BANK_41E_INSTR_0000_SND_0000.wav",
-        "BANK_422_INSTR_0000_SND_0000.wav"
-    ],
-    "ko_firstturn": [
-        "BANK_3A0_INSTR_0000_SND_0000.wav",
-        "BANK_417_INSTR_0000_SND_0000.wav",
-        "BANK_418_INSTR_0000_SND_0000.wav"
-    ],
-    "ko_last": [
-        "BANK_423_INSTR_0000_SND_0000.wav",
-        "BANK_424_INSTR_0000_SND_0000.wav",
-        "BANK_425_INSTR_0000_SND_0000.wav"
-    ],
-    "ko_lighthit": [
-        "BANK_41C_INSTR_0000_SND_0000.wav"
-    ],
-    "ko_longlived": [
-        "BANK_41A_INSTR_0000_SND_0000.wav",
-        "BANK_41B_INSTR_0000_SND_0000.wav"
-    ],
-    "ko_ohko": [
-        "BANK_410_INSTR_0000_SND_0000.wav",
-        "BANK_411_INSTR_0000_SND_0000.wav",
-        "BANK_412_INSTR_0000_SND_0000.wav",
-        "BANK_413_INSTR_0000_SND_0000.wav",
-        "BANK_419_INSTR_0000_SND_0000.wav"
-    ],
-    "ko_self": [
-        "BANK_41F_INSTR_0000_SND_0000.wav"
-    ],
-    "miss": [
-        "BANK_3CD_INSTR_0000_SND_0000.wav",
-        "BANK_3CE_INSTR_0000_SND_0000.wav",
-        "BANK_3CF_INSTR_0000_SND_0000.wav",
-        "BANK_3D2_INSTR_0000_SND_0000.wav",
-        "BANK_3D3_INSTR_0000_SND_0000.wav"
-    ],
-    "miss_again": [
-        "BANK_3D0_INSTR_0000_SND_0000.wav",
-        "BANK_3D1_INSTR_0000_SND_0000.wav",
-        "BANK_3D4_INSTR_0000_SND_0000.wav",
-        "BANK_3D5_INSTR_0000_SND_0000.wav"
-    ],
-    "moves": [
-        "Absorb",
-        "Acid",
-        "Aeroblast",
-        "Ancient Power",
-        "Attract",
-        "Aurora Beam",
-        "Barrage",
-        "Baton Pass",
-        "Beat Up",
-        "Bide",
-        "Bind",
-        "Bite",
-        "Blizzard",
-        "Body Slam",
-        "Bone Club",
-        "Bone Rush",
-        "Bonemerang",
-        "Bubble Beam",
-        "Bubble",
-        "Charm",
-        "Clamp",
-        "Comet Punch",
-        "Confuse Ray",
-        "Confusion",
-        "Constrict",
-        "Cotton Spore",
-        "Counter",
-        "Crabhammer",
-        "Cross Chop",
-        "Crunch",
-        "Curse",
-        "Cut",
-        "Destiny Bond",
-        "Dig",
-        "Disable",
-        "Dizzy Punch",
-        "Double Kick",
-        "Double Slap",
-        "Double-Edge",
-        "Dragon Breath",
-        "Dragon Rage",
-        "Dream Eater",
-        "Drill Peck",
-        "Dynamic Punch",
-        "Earthquake",
-        "Egg Bomb",
-        "Ember",
-        "Encore",
-        "Explosion",
-        "Extreme Speed",
-        "False Swipe",
-        "Feint Attack",
-        "Fire Blast",
-        "Fire Punch",
-        "Fire Spin",
-        "Fissure",
-        "Flail",
-        "Flame Wheel",
-        "Flamethrower",
-        "Flash",
-        "Fly",
-        "Foresight",
-        "Frustration",
-        "Fury Attack",
-        "Fury Cutter",
-        "Fury Swipes",
-        "Future Sight",
-        "Giga Drain",
-        "Glare",
-        "Growl",
-        "Guillotine",
-        "Gust",
-        "Haze",
-        "Headbutt",
-        "Hidden Power",
-        "High Jump Kick",
-        "Horn Attack",
-        "Horn Drill",
-        "Hydro Pump",
-        "Hyper Beam",
-        "Hyper Fang",
-        "Hypnosis",
-        "Ice Beam",
-        "Ice Punch",
-        "Icy Wind",
-        "Iron Tail",
-        "Jump Kick",
-        "Karate Chop",
-        "Kinesis",
-        "Leech Life",
-        "Leech Seed",
-        "Leer",
-        "Lick",
-        "Lock-On",
-        "Lovely Kiss",
-        "Low Kick",
-        "Mach Punch",
-        "Magnitude",
-        "Mean Look",
-        "Mega Drain",
-        "Mega Kick",
-        "Mega Punch",
-        "Megahorn",
-        "Metal Claw",
-        "Mind Reader",
-        "Minimize",
-        "Mirror Coat",
-        "Mud-Slap",
-        "Night Shade",
-        "Nightmare",
-        "Octazooka",
-        "Outrage",
-        "Pain Split",
-        "Pay Day",
-        "Peck",
-        "Perish Song",
-        "Petal Dance",
-        "Pin Missile",
-        "Poison Gas",
-        "Poison Powder",
-        "Poison Sting",
-        "Pound",
-        "Powder Snow",
-        "Present",
-        "Psybeam",
-        "Psychic",
-        "Psywave",
-        "Pursuit",
-        "Quick Attack",
-        "Rage",
-        "Rapid Spin",
-        "Razor Leaf",
-        "Razor Wind",
-        "Return",
-        "Reversal",
-        "Roar",
-        "Rock Slide",
-        "Rock Smash",
-        "Rock Throw",
-        "Rolling Kick",
-        "Rollout",
-        "Sacred Fire",
-        "Sand Attack",
-        "Scary Face",
-        "Scratch",
-        "Screech",
-        "Seismic Toss",
-        "Self-Destruct",
-        "Shadow Ball",
-        "Sing",
-        "Skull Bash",
-        "Sky Attack",
-        "Slam",
-        "Slash",
-        "Sleep Powder",
-        "Sludge Bomb",
-        "Sludge",
-        "Smog",
-        "Smokescreen",
-        "Snore",
-        "Solar Beam",
-        "Sonic Boom",
-        "Spark",
-        "Spider Web",
-        "Spike Cannon",
-        "Spikes",
-        "Spite",
-        "Spore",
-        "Steel Wing",
-        "Stomp",
-        "Strength",
-        "String Shot",
-        "Struggle",
-        "Stun Spore",
-        "Submission",
-        "Super Fang",
-        "Supersonic",
-        "Surf",
-        "Swagger",
-        "Sweet Kiss",
-        "Sweet Scent",
-        "Swift",
-        "Tackle",
-        "Tail Whip",
-        "Take Down",
-        "Teleport",
-        "Thief",
-        "Thrash",
-        "Thunder Punch",
-        "Thunder Shock",
-        "Thunder Wave",
-        "Thunder",
-        "Thunderbolt",
-        "Toxic",
-        "Tri Attack",
-        "Triple Kick",
-        "Twineedle",
-        "Twister",
-        "Vine Whip",
-        "Vise Grip",
-        "Vital Throw",
-        "Water Gun",
-        "Waterfall",
-        "Whirlpool",
-        "Whirlwind",
-        "Wing Attack",
-        "Wrap",
-        "Zap Cannon"
-    ],
-    "no_effect": [
-        "BANK_3D6_INSTR_0000_SND_0000.wav",
-        "BANK_3D7_INSTR_0000_SND_0000.wav",
-        "BANK_3D8_INSTR_0000_SND_0000.wav",
-        "BANK_3D9_INSTR_0000_SND_0000.wav"
-    ],
-    "not_very_effective": [
-        "BANK_379_INSTR_0000_SND_0000.wav",
-        "BANK_37A_INSTR_0000_SND_0000.wav",
-        "BANK_389_INSTR_0000_SND_0000.wav"
-    ],
-    "pokemon": [
-        "Abra",
-        "Aerodactyl",
-        "Aipom",
-        "Alakazam",
-        "Ampharos",
-        "Arbok",
-        "Arcanine",
-        "Ariados",
-        "Articuno",
-        "Azumarill",
-        "Bayleef",
-        "Beedrill",
-        "Bellossom",
-        "Bellsprout",
-        "Blastoise",
-        "Blissey",
-        "Bulbasaur",
-        "Butterfree",
-        "Caterpie",
-        "Celebi",
-        "Chansey",
-        "Charizard",
-        "Charmander",
-        "Charmeleon",
-        "Chikorita",
-        "Chinchou",
-        "Clefable",
-        "Clefairy",
-        "Cleffa",
-        "Cloyster",
-        "Corsola",
-        "Crobat",
-        "Croconaw",
-        "Cubone",
-        "Cyndaquil",
-        "Delibird",
-        "Dewgong",
-        "Diglett",
-        "Ditto",
-        "Dodrio",
-        "Doduo",
-        "Donphan",
-        "Dragonair",
-        "Dragonite",
-        "Dratini",
-        "Drowzee",
-        "Dugtrio",
-        "Dunsparce",
-        "Eevee",
-        "Ekans",
-        "Electabuzz",
-        "Electrode",
-        "Elekid",
-        "Entei",
-        "Espeon",
-        "Exeggcute",
-        "Exeggutor",
-        "Farfetch\u2019d",
-        "Fearow",
-        "Feraligatr",
-        "Flaaffy",
-        "Flareon",
-        "Forretress",
-        "Furret",
-        "Gastly",
-        "Gengar",
-        "Geodude",
-        "Girafarig",
-        "Gligar",
-        "Gloom",
-        "Golbat",
-        "Goldeen",
-        "Golduck",
-        "Golem",
-        "Granbull",
-        "Graveler",
-        "Grimer",
-        "Growlithe",
-        "Gyarados",
-        "Haunter",
-        "Heracross",
-        "Hitmonchan",
-        "Hitmonlee",
-        "Hitmontop",
-        "Ho-Oh",
-        "Hoothoot",
-        "Hoppip",
-        "Horsea",
-        "Houndoom",
-        "Houndour",
-        "Hypno",
-        "Igglybuff",
-        "Ivysaur",
-        "Jigglypuff",
-        "Jolteon",
-        "Jumpluff",
-        "Jynx",
-        "Kabuto",
-        "Kabutops",
-        "Kadabra",
-        "Kakuna",
-        "Kangaskhan",
-        "Kingdra",
-        "Kingler",
-        "Koffing",
-        "Krabby",
-        "Lanturn",
-        "Lapras",
-        "Larvitar",
-        "Ledian",
-        "Ledyba",
-        "Lickitung",
-        "Lugia",
-        "Machamp",
-        "Machoke",
-        "Machop",
-        "Magby",
-        "Magcargo",
-        "Magikarp",
-        "Magmar",
-        "Magnemite",
-        "Magneton",
-        "Mankey",
-        "Mantine",
-        "Mareep",
-        "Marill",
-        "Marowak",
-        "Meganium",
-        "Meowth",
-        "Metapod",
-        "Mew",
-        "Mewtwo",
-        "Miltank",
-        "Misdreavus",
-        "Moltres",
-        "Mr. Mime",
-        "Muk",
-        "Murkrow",
-        "Natu",
-        "Nidoking",
-        "Nidoqueen",
-        "Nidoran-F",
-        "Nidoran-M",
-        "Nidorina",
-        "Nidorino",
-        "Ninetales",
-        "Noctowl",
-        "Octillery",
-        "Oddish",
-        "Omanyte",
-        "Omastar",
-        "Onix",
-        "Paras",
-        "Parasect",
-        "Persian",
-        "Phanpy",
-        "Pichu",
-        "Pidgeot",
-        "Pidgeotto",
-        "Pidgey",
-        "Pikachu",
-        "Piloswine",
-        "Pineco",
-        "Pinsir",
-        "Politoed",
-        "Poliwag",
-        "Poliwhirl",
-        "Poliwrath",
-        "Ponyta",
-        "Porygon",
-        "Porygon2",
-        "Primeape",
-        "Psyduck",
-        "Pupitar",
-        "Quagsire",
-        "Quilava",
-        "Qwilfish",
-        "Raichu",
-        "Raikou",
-        "Rapidash",
-        "Raticate",
-        "Rattata",
-        "Remoraid",
-        "Rhydon",
-        "Rhyhorn",
-        "Sandshrew",
-        "Sandslash",
-        "Scizor",
-        "Scyther",
-        "Seadra",
-        "Seaking",
-        "Seel",
-        "Sentret",
-        "Shellder",
-        "Shuckle",
-        "Skarmory",
-        "Skiploom",
-        "Slowbro",
-        "Slowking",
-        "Slowpoke",
-        "Slugma",
-        "Smeargle",
-        "Smoochum",
-        "Sneasel",
-        "Snorlax",
-        "Snubbull",
-        "Spearow",
-        "Spinarak",
-        "Squirtle",
-        "Stantler",
-        "Starmie",
-        "Staryu",
-        "Steelix",
-        "Sudowoodo",
-        "Suicune",
-        "Sunflora",
-        "Sunkern",
-        "Swinub",
-        "Tangela",
-        "Tauros",
-        "Teddiursa",
-        "Tentacool",
-        "Tentacruel",
-        "Togepi",
-        "Togetic",
-        "Totodile",
-        "Typhlosion",
-        "Tyranitar",
-        "Tyrogue",
-        "Umbreon",
-        "Unown",
-        "Ursaring",
-        "Vaporeon",
-        "Venomoth",
-        "Venonat",
-        "Venusaur",
-        "Victreebel",
-        "Vileplume",
-        "Voltorb",
-        "Vulpix",
-        "Wartortle",
-        "Weedle",
-        "Weepinbell",
-        "Weezing",
-        "Wigglytuff",
-        "Wobbuffet",
-        "Wooper",
-        "Xatu",
-        "Yanma",
-        "Zapdos",
-        "Zubat"
-    ],
-    "rain_end": [
-        "BANK_4A8_INSTR_0000_SND_0000.wav",
-        "BANK_523_INSTR_0000_SND_0000.wav"
-    ],
-    "rain_start": [
-        "BANK_4A2_INSTR_0000_SND_0000.wav",
-        "BANK_4A3_INSTR_0000_SND_0000.wav",
-        "BANK_51F_INSTR_0000_SND_0000.wav",
-        "BANK_520_INSTR_0000_SND_0000.wav"
-    ],
-    "sand_end": [
-        "BANK_4A9_INSTR_0000_SND_0000.wav",
-        "BANK_52B_INSTR_0000_SND_0000.wav"
-    ],
-    "sand_start": [
-        "BANK_4A4_INSTR_0000_SND_0000.wav",
-        "BANK_4A5_INSTR_0000_SND_0000.wav",
-        "BANK_528_INSTR_0000_SND_0000.wav",
-        "BANK_529_INSTR_0000_SND_0000.wav",
-        "BANK_52A_INSTR_0000_SND_0000.wav",
-        "BANK_52C_INSTR_0000_SND_0000.wav",
-        "BANK_52D_INSTR_0000_SND_0000.wav"
-    ],
-    "sub_hit": [
-        "BANK_3BF_INSTR_0000_SND_0000.wav",
-        "BANK_3C0_INSTR_0000_SND_0000.wav"
-    ],
-    "sub_start": [
-        "BANK_4FC_INSTR_0000_SND_0000.wav"
-    ],
-    "sun_end": [
-        "BANK_4AA_INSTR_0000_SND_0000.wav",
-        "BANK_526_INSTR_0000_SND_0000.wav"
-    ],
-    "sun_start": [
-        "BANK_4A6_INSTR_0000_SND_0000.wav",
-        "BANK_4A7_INSTR_0000_SND_0000.wav",
-        "BANK_524_INSTR_0000_SND_0000.wav",
-        "BANK_527_INSTR_0000_SND_0000.wav"
-    ],
-    "supereffective": [
-        "BANK_380_INSTR_0000_SND_0000.wav",
-        "BANK_381_INSTR_0000_SND_0000.wav",
-        "BANK_382_INSTR_0000_SND_0000.wav",
-        "BANK_383_INSTR_0000_SND_0000.wav",
-        "BANK_384_INSTR_0000_SND_0000.wav",
-        "BANK_385_INSTR_0000_SND_0000.wav",
-        "BANK_386_INSTR_0000_SND_0000.wav",
-        "BANK_387_INSTR_0000_SND_0000.wav",
-        "BANK_388_INSTR_0000_SND_0000.wav"
-    ],
-    "switch": [
-        "BANK_364_INSTR_0000_SND_0000.wav",
-        "BANK_365_INSTR_0000_SND_0000.wav",
-        "BANK_366_INSTR_0000_SND_0000.wav",
-        "BANK_367_INSTR_0000_SND_0000.wav",
-        "BANK_368_INSTR_0000_SND_0000.wav",
-        "BANK_369_INSTR_0000_SND_0000.wav",
-        "BANK_370_INSTR_0000_SND_0000.wav",
-        "BANK_371_INSTR_0000_SND_0000.wav"
-    ],
-    "switch_again": [
-        "BANK_36A_INSTR_0000_SND_0000.wav",
-        "BANK_36B_INSTR_0000_SND_0000.wav"
-    ],
-    "switch_baton_pass": [
-        "BANK_36F_INSTR_0000_SND_0000.wav"
-    ],
-    "switch_double": [
-        "BANK_36C_INSTR_0000_SND_0000.wav"
-    ],
-    "switch_forced": [
-        "BANK_372_INSTR_0000_SND_0000.wav"
-    ],
-    "time_almost": [
-        "BANK_569_INSTR_0000_SND_0000.wav"
-    ],
-    "time_half": [
-        "BANK_568_INSTR_0000_SND_0000.wav"
-    ],
-    "time_out": [
-        "BANK_56A_INSTR_0000_SND_0000.wav"
-    ],
-    "time_plenty": [
-        "BANK_567_INSTR_0000_SND_0000.wav"
-    ]
+  "attack": [
+    "assets/supereffective/BANK_381_INSTR_0000_SND_0000.wav",
+    "assets/attack/BANK_394_INSTR_0000_SND_0000.wav",
+    "assets/attack/BANK_395_INSTR_0000_SND_0000.wav",
+    "assets/attack/BANK_396_INSTR_0000_SND_0000.wav",
+    "assets/attack/BANK_397_INSTR_0000_SND_0000.wav",
+    "assets/attack/BANK_398_INSTR_0000_SND_0000.wav",
+    "assets/attack/BANK_3A1_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_3BC_INSTR_0000_SND_0000.wav"
+  ],
+  "attack_crit": [
+    "assets/attack_crit/BANK_37B_INSTR_0000_SND_0000.wav",
+    "assets/attack_crit/BANK_37C_INSTR_0000_SND_0000.wav",
+    "assets/attack_crit/BANK_37D_INSTR_0000_SND_0000.wav",
+    "assets/attack_crit/BANK_37E_INSTR_0000_SND_0000.wav",
+    "assets/attack_crit/BANK_37F_INSTR_0000_SND_0000.wav",
+    "assets/supereffective/BANK_380_INSTR_0000_SND_0000.wav"
+  ],
+  "attack_crit_super": [
+    "assets/attack_rocktype/BANK_373_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_374_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_375_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_376_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_377_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_378_INSTR_0000_SND_0000.wav"
+  ],
+  "attack_lighthit": [
+    "assets/attack_lighthit/BANK_399_INSTR_0000_SND_0000.wav",
+    "assets/attack_lighthit/BANK_39A_INSTR_0000_SND_0000.wav",
+    "assets/attack_lighthit/BANK_39B_INSTR_0000_SND_0000.wav",
+    "assets/attack_lighthit/BANK_39C_INSTR_0000_SND_0000.wav",
+    "assets/attack_lighthit/BANK_39D_INSTR_0000_SND_0000.wav"
+  ],
+  "attack_ohko": [
+    "assets/attack_crit/BANK_3B2_INSTR_0000_SND_0000.wav",
+    "assets/attack_crit/BANK_3B3_INSTR_0000_SND_0000.wav",
+    "assets/attack_crit/BANK_3B4_INSTR_0000_SND_0000.wav"
+  ],
+  "attack_redhealth": [
+    "assets/attack_redhealth/BANK_3A4_INSTR_0000_SND_0000.wav",
+    "assets/attack_redhealth/BANK_3A5_INSTR_0000_SND_0000.wav",
+    "assets/attack_redhealth/BANK_3A6_INSTR_0000_SND_0000.wav",
+    "assets/attack_redhealth/BANK_3A7_INSTR_0000_SND_0000.wav",
+    "assets/attack_redhealth/BANK_3A8_INSTR_0000_SND_0000.wav"
+  ],
+  "attack_strong": [
+    "assets/attack_strong/BANK_38D_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_38E_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_38F_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_390_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_391_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_392_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_393_INSTR_0000_SND_0000.wav"
+  ],
+  "attack_strong_firstturn": [
+    "assets/attack_strong_firstturn/BANK_39E_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong_firstturn/BANK_39F_INSTR_0000_SND_0000.wav",
+    "assets/ko_firstturn/BANK_3A0_INSTR_0000_SND_0000.wav"
+  ],
+  "attack_strong_nve": [
+    "assets/attack_strong_nve/BANK_3AC_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_3AD_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_3AE_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_3AF_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_3B0_INSTR_0000_SND_0000.wav",
+    "assets/attack_strong/BANK_3B1_INSTR_0000_SND_0000.wav"
+  ],
+  "attack_weak_super": [
+    "assets/attack_lighthit/BANK_3A9_INSTR_0000_SND_0000.wav",
+    "assets/attack_lighthit/BANK_3AA_INSTR_0000_SND_0000.wav",
+    "assets/attack_lighthit/BANK_3AB_INSTR_0000_SND_0000.wav"
+  ],
+  "attract": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_541_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_542_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_543_INSTR_0000_SND_0000.wav"
+  ],
+  "battle_end": [
+    "assets/battle_end/BANK_3EA_INSTR_0000_SND_0000.wav"
+  ],
+  "battle_start": [
+    "assets/battle_start/anything goes.wav",
+    "assets/battle_start/battle now.wav",
+    "assets/battle_start/free battle.wav"
+  ],
+  "battle_start_custom": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Introductions/custom rules.wav"
+  ],
+  "battle_start_lc": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Introductions/little cup.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Introductions/little cup rules.wav"
+  ],
+  "battle_start_pokecup": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Introductions/pok‚ cup rules.wav"
+  ],
+  "battle_start_tournament": [
+    "assets/battle_start/event battle.wav"
+  ],
+  "belly_drum": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_51E_INSTR_0000_SND_0000.wav"
+  ],
+  "bide_active": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_506_INSTR_0000_SND_0000.wav"
+  ],
+  "bide_end": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_507_INSTR_0000_SND_0000.wav"
+  ],
+  "bide_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_505_INSTR_0000_SND_0000.wav"
+  ],
+  "blocked": [
+    "assets/blocked/BANK_3E5_INSTR_0000_SND_0000.wav",
+    "assets/blocked/BANK_3E6_INSTR_0000_SND_0000.wav",
+    "assets/blocked/BANK_3E7_INSTR_0000_SND_0000.wav",
+    "assets/blocked/BANK_3E8_INSTR_0000_SND_0000.wav",
+    "assets/blocked/BANK_3E9_INSTR_0000_SND_0000.wav"
+  ],
+  "boost": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4D5_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4D9_INSTR_0000_SND_0000.wav"
+  ],
+  "boost_accuracy": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4C8_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4CF_INSTR_0000_SND_0000.wav"
+  ],
+  "boost_again": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4D7_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4DA_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4DB_INSTR_0000_SND_0000.wav"
+  ],
+  "boost_all": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_518_INSTR_0000_SND_0000.wav"
+  ],
+  "boost_atk": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4C3_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4CA_INSTR_0000_SND_0000.wav"
+  ],
+  "boost_def": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4C4_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4CB_INSTR_0000_SND_0000.wav"
+  ],
+  "boost_evasion": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4C9_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4D0_INSTR_0000_SND_0000.wav"
+  ],
+  "boost_multi": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4D8_INSTR_0000_SND_0000.wav"
+  ],
+  "boost_spa": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4C6_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4CD_INSTR_0000_SND_0000.wav"
+  ],
+  "boost_spd": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4C7_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4CE_INSTR_0000_SND_0000.wav"
+  ],
+  "boost_spe": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4C5_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4CC_INSTR_0000_SND_0000.wav"
+  ],
+  "cant_again": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4EE_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4EF_INSTR_0000_SND_0000.wav"
+  ],
+  "cant_both": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4F0_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4F1_INSTR_0000_SND_0000.wav"
+  ],
+  "cant_frz": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4E9_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4EA_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4EB_INSTR_0000_SND_0000.wav"
+  ],
+  "cant_par": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4EC_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4ED_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4F2_INSTR_0000_SND_0000.wav"
+  ],
+  "cant_slp": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4E6_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4E7_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4E8_INSTR_0000_SND_0000.wav"
+  ],
+  "charge": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_504_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_508_INSTR_0000_SND_0000.wav"
+  ],
+  "clear_stats": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_50C_INSTR_0000_SND_0000.wav"
+  ],
+  "confusion_active": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4F6_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4F7_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4F8_INSTR_0000_SND_0000.wav"
+  ],
+  "confusion_hit": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4F5_INSTR_0000_SND_0000.wav"
+  ],
+  "copy_stats": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_52E_INSTR_0000_SND_0000.wav"
+  ],
+  "cure": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4C2_INSTR_0000_SND_0000.wav"
+  ],
+  "cure_confusion": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4F9_INSTR_0000_SND_0000.wav"
+  ],
+  "cure_frz": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4BF_INSTR_0000_SND_0000.wav"
+  ],
+  "cure_slp": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4BC_INSTR_0000_SND_0000.wav"
+  ],
+  "cure_slp_long": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4BD_INSTR_0000_SND_0000.wav"
+  ],
+  "cure_slp_quick": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4BE_INSTR_0000_SND_0000.wav"
+  ],
+  "cure_team": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_515_INSTR_0000_SND_0000.wav"
+  ],
+  "curse_boost": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_51D_INSTR_0000_SND_0000.wav"
+  ],
+  "curse_damage": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_51B_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_51C_INSTR_0000_SND_0000.wav"
+  ],
+  "curse_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_51A_INSTR_0000_SND_0000.wav"
+  ],
+  "destiny_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_546_INSTR_0000_SND_0000.wav"
+  ],
+  "dig": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_500_INSTR_0000_SND_0000.wav"
+  ],
+  "dig_again": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_501_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_502_INSTR_0000_SND_0000.wav"
+  ],
+  "disable_end": [
+    "assets/disable_end/BANK_4E4_INSTR_0000_SND_0000.wav",
+    "assets/disable_end/BANK_4E5_INSTR_0000_SND_0000.wav"
+  ],
+  "disable_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4E3_INSTR_0000_SND_0000.wav"
+  ],
+  "encore_end": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_511_INSTR_0000_SND_0000.wav"
+  ],
+  "encore_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_510_INSTR_0000_SND_0000.wav"
+  ],
+  "endure_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_539_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_53A_INSTR_0000_SND_0000.wav"
+  ],
+  "endured_hit": [
+    "assets/endured_hit/BANK_53B_INSTR_0000_SND_0000.wav",
+    "assets/endured_hit/BANK_53C_INSTR_0000_SND_0000.wav"
+  ],
+  "explode": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4FA_INSTR_0000_SND_0000.wav"
+  ],
+  "fail": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_3B9_INSTR_0000_SND_0000.wav",
+    "assets/fail/BANK_3BA_INSTR_0000_SND_0000.wav",
+    "assets/fail/BANK_3C9_INSTR_0000_SND_0000.wav",
+    "assets/fail/BANK_3CA_INSTR_0000_SND_0000.wav"
+  ],
+  "fail_again": [
+    "assets/fail_again/BANK_3BB_INSTR_0000_SND_0000.wav",
+    "assets/fail_again/BANK_3CB_INSTR_0000_SND_0000.wav",
+    "assets/fail_again/BANK_3CC_INSTR_0000_SND_0000.wav"
+  ],
+  "flinch": [
+    "assets/flinch/BANK_513_INSTR_0000_SND_0000.wav"
+  ],
+  "fly": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4FD_INSTR_0000_SND_0000.wav"
+  ],
+  "fly_again": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4FE_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4FF_INSTR_0000_SND_0000.wav"
+  ],
+  "foresight": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_548_INSTR_0000_SND_0000.wav"
+  ],
+  "future_hit": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_545_INSTR_0000_SND_0000.wav"
+  ],
+  "future_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_544_INSTR_0000_SND_0000.wav"
+  ],
+  "heal": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4C0_INSTR_0000_SND_0000.wav"
+  ],
+  "heal_bell": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_514_INSTR_0000_SND_0000.wav"
+  ],
+  "item_berry": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_55D_INSTR_0000_SND_0000.wav"
+  ],
+  "item_berryjuice": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_55C_INSTR_0000_SND_0000.wav"
+  ],
+  "item_bitterberry": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_559_INSTR_0000_SND_0000.wav"
+  ],
+  "item_burntberry": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_557_INSTR_0000_SND_0000.wav"
+  ],
+  "item_cure": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_535_INSTR_0000_SND_0000.wav"
+  ],
+  "item_goldberry": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_55E_INSTR_0000_SND_0000.wav"
+  ],
+  "item_heal": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_534_INSTR_0000_SND_0000.wav"
+  ],
+  "item_iceberry": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_558_INSTR_0000_SND_0000.wav"
+  ],
+  "item_leftovers": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_560_INSTR_0000_SND_0000.wav"
+  ],
+  "item_mintberry": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_55A_INSTR_0000_SND_0000.wav"
+  ],
+  "item_miracleberry": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_55B_INSTR_0000_SND_0000.wav"
+  ],
+  "item_mysteryberry": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_55F_INSTR_0000_SND_0000.wav"
+  ],
+  "item_pp": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_54E_INSTR_0000_SND_0000.wav"
+  ],
+  "item_protect": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_565_INSTR_0000_SND_0000.wav"
+  ],
+  "item_przcureberry": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_556_INSTR_0000_SND_0000.wav"
+  ],
+  "item_psncureberry": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_555_INSTR_0000_SND_0000.wav"
+  ],
+  "item_stolen": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_519_INSTR_0000_SND_0000.wav"
+  ],
+  "item_used": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Item/BANK_54D_INSTR_0000_SND_0000.wav"
+  ],
+  "ko": [
+    "assets/ko/BANK_3A3_INSTR_0000_SND_0000.wav",
+    "assets/ko/BANK_409_INSTR_0000_SND_0000.wav",
+    "assets/ko/BANK_40A_INSTR_0000_SND_0000.wav",
+    "assets/ko/BANK_40B_INSTR_0000_SND_0000.wav",
+    "assets/ko/BANK_40C_INSTR_0000_SND_0000.wav",
+    "assets/ko/BANK_40D_INSTR_0000_SND_0000.wav",
+    "assets/ko/BANK_40E_INSTR_0000_SND_0000.wav",
+    "assets/ko/BANK_40F_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_double": [
+    "assets/ko_double/BANK_41D_INSTR_0000_SND_0000.wav",
+    "assets/ko_double/BANK_41E_INSTR_0000_SND_0000.wav",
+    "assets/ko_double/BANK_422_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_easy": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Knockout/BANK_414_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Knockout/BANK_415_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_firstturn": [
+    "assets/ko_firstturn/BANK_417_INSTR_0000_SND_0000.wav",
+    "assets/ko_firstturn/BANK_418_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_firstturn_ohko": [
+    "assets/ko_ohko/BANK_419_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_last": [
+    "assets/ko_last/BANK_423_INSTR_0000_SND_0000.wav",
+    "assets/ko_last/BANK_424_INSTR_0000_SND_0000.wav",
+    "assets/ko_last/BANK_425_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_level": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Knockout/BANK_416_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_lighthit": [
+    "assets/ko_lighthit/BANK_41C_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_longlived": [
+    "assets/ko_longlived/BANK_41A_INSTR_0000_SND_0000.wav",
+    "assets/ko_longlived/BANK_41B_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_next": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_484_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_485_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_486_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_487_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_488_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_489_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_ohko": [
+    "assets/ko_ohko/BANK_410_INSTR_0000_SND_0000.wav",
+    "assets/ko_ohko/BANK_411_INSTR_0000_SND_0000.wav",
+    "assets/ko_ohko/BANK_412_INSTR_0000_SND_0000.wav",
+    "assets/ko_ohko/BANK_413_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_remaining": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_48A_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_48B_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_self": [
+    "assets/ko_self/BANK_41F_INSTR_0000_SND_0000.wav"
+  ],
+  "ko_together": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Knockout/BANK_420_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_547_INSTR_0000_SND_0000.wav"
+  ],
+  "light_screen_end": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4D3_INSTR_0000_SND_0000.wav"
+  ],
+  "light_screen_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4D1_INSTR_0000_SND_0000.wav"
+  ],
+  "lock_on": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_53D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_53E_INSTR_0000_SND_0000.wav"
+  ],
+  "mimic": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_509_INSTR_0000_SND_0000.wav"
+  ],
+  "miss": [
+    "assets/miss/BANK_3CD_INSTR_0000_SND_0000.wav",
+    "assets/miss/BANK_3CE_INSTR_0000_SND_0000.wav",
+    "assets/miss/BANK_3CF_INSTR_0000_SND_0000.wav",
+    "assets/miss/BANK_3D2_INSTR_0000_SND_0000.wav",
+    "assets/miss/BANK_3D3_INSTR_0000_SND_0000.wav"
+  ],
+  "miss_again": [
+    "assets/miss_again/BANK_3D0_INSTR_0000_SND_0000.wav",
+    "assets/miss_again/BANK_3D1_INSTR_0000_SND_0000.wav",
+    "assets/miss_again/BANK_3D4_INSTR_0000_SND_0000.wav",
+    "assets/miss_again/BANK_3D5_INSTR_0000_SND_0000.wav"
+  ],
+  "mist": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_564_INSTR_0000_SND_0000.wav"
+  ],
+  "move:absorb": [
+    "assets/moves/Absorb.wav"
+  ],
+  "move:acid": [
+    "assets/moves/Acid.wav"
+  ],
+  "move:aeroblast": [
+    "assets/moves/Aeroblast.wav"
+  ],
+  "move:ancientpower": [
+    "assets/moves/Ancient Power.wav"
+  ],
+  "move:attract": [
+    "assets/moves/Attract.wav"
+  ],
+  "move:aurorabeam": [
+    "assets/moves/Aurora Beam.wav"
+  ],
+  "move:barrage": [
+    "assets/moves/Barrage.wav"
+  ],
+  "move:batonpass": [
+    "assets/moves/Baton Pass.wav"
+  ],
+  "move:beatup": [
+    "assets/moves/Beat Up.wav"
+  ],
+  "move:bide": [
+    "assets/moves/Bide.wav"
+  ],
+  "move:bind": [
+    "assets/moves/Bind.wav"
+  ],
+  "move:bite": [
+    "assets/moves/Bite.wav"
+  ],
+  "move:blizzard": [
+    "assets/moves/Blizzard.wav"
+  ],
+  "move:bodyslam": [
+    "assets/moves/Body Slam.wav"
+  ],
+  "move:boneclub": [
+    "assets/moves/Bone Club.wav"
+  ],
+  "move:bonemerang": [
+    "assets/moves/Bonemerang.wav"
+  ],
+  "move:bonerush": [
+    "assets/moves/Bone Rush.wav"
+  ],
+  "move:bubble": [
+    "assets/moves/Bubble.wav"
+  ],
+  "move:bubblebeam": [
+    "assets/moves/Bubble Beam.wav"
+  ],
+  "move:charm": [
+    "assets/moves/Charm.wav"
+  ],
+  "move:clamp": [
+    "assets/moves/Clamp.wav"
+  ],
+  "move:cometpunch": [
+    "assets/moves/Comet Punch.wav"
+  ],
+  "move:confuseray": [
+    "assets/moves/Confuse Ray.wav"
+  ],
+  "move:confusion": [
+    "assets/moves/Confusion.wav"
+  ],
+  "move:constrict": [
+    "assets/moves/Constrict.wav"
+  ],
+  "move:cottonspore": [
+    "assets/moves/Cotton Spore.wav"
+  ],
+  "move:counter": [
+    "assets/moves/Counter.wav"
+  ],
+  "move:crabhammer": [
+    "assets/moves/Crabhammer.wav"
+  ],
+  "move:crosschop": [
+    "assets/moves/Cross Chop.wav"
+  ],
+  "move:crunch": [
+    "assets/moves/Crunch.wav"
+  ],
+  "move:curse": [
+    "assets/moves/Curse.wav"
+  ],
+  "move:cut": [
+    "assets/moves/Cut.wav"
+  ],
+  "move:destinybond": [
+    "assets/moves/Destiny Bond.wav"
+  ],
+  "move:dig": [
+    "assets/moves/Dig.wav"
+  ],
+  "move:disable": [
+    "assets/moves/Disable.wav"
+  ],
+  "move:dizzypunch": [
+    "assets/moves/Dizzy Punch.wav"
+  ],
+  "move:doubleedge": [
+    "assets/moves/Double-Edge.wav"
+  ],
+  "move:doublekick": [
+    "assets/moves/Double Kick.wav"
+  ],
+  "move:doubleslap": [
+    "assets/moves/Double Slap.wav"
+  ],
+  "move:dragonbreath": [
+    "assets/moves/Dragon Breath.wav"
+  ],
+  "move:dragonrage": [
+    "assets/moves/Dragon Rage.wav"
+  ],
+  "move:dreameater": [
+    "assets/moves/Dream Eater.wav"
+  ],
+  "move:drillpeck": [
+    "assets/moves/Drill Peck.wav"
+  ],
+  "move:dynamicpunch": [
+    "assets/moves/Dynamic Punch.wav"
+  ],
+  "move:earthquake": [
+    "assets/moves/Earthquake.wav"
+  ],
+  "move:eggbomb": [
+    "assets/moves/Egg Bomb.wav"
+  ],
+  "move:ember": [
+    "assets/moves/Ember.wav"
+  ],
+  "move:encore": [
+    "assets/moves/Encore.wav"
+  ],
+  "move:explosion": [
+    "assets/moves/Explosion.wav"
+  ],
+  "move:extremespeed": [
+    "assets/moves/Extreme Speed.wav"
+  ],
+  "move:falseswipe": [
+    "assets/moves/False Swipe.wav"
+  ],
+  "move:feintattack": [
+    "assets/moves/Feint Attack.wav"
+  ],
+  "move:fireblast": [
+    "assets/moves/Fire Blast.wav"
+  ],
+  "move:firepunch": [
+    "assets/moves/Fire Punch.wav"
+  ],
+  "move:firespin": [
+    "assets/moves/Fire Spin.wav"
+  ],
+  "move:fissure": [
+    "assets/moves/Fissure.wav"
+  ],
+  "move:flail": [
+    "assets/moves/Flail.wav"
+  ],
+  "move:flamethrower": [
+    "assets/moves/Flamethrower.wav"
+  ],
+  "move:flamewheel": [
+    "assets/moves/Flame Wheel.wav"
+  ],
+  "move:flash": [
+    "assets/moves/Flash.wav"
+  ],
+  "move:fly": [
+    "assets/moves/Fly.wav"
+  ],
+  "move:foresight": [
+    "assets/moves/Foresight.wav"
+  ],
+  "move:frustration": [
+    "assets/moves/Frustration.wav"
+  ],
+  "move:furyattack": [
+    "assets/moves/Fury Attack.wav"
+  ],
+  "move:furycutter": [
+    "assets/moves/Fury Cutter.wav"
+  ],
+  "move:furyswipes": [
+    "assets/moves/Fury Swipes.wav"
+  ],
+  "move:futuresight": [
+    "assets/moves/Future Sight.wav"
+  ],
+  "move:gigadrain": [
+    "assets/moves/Giga Drain.wav"
+  ],
+  "move:glare": [
+    "assets/moves/Glare.wav"
+  ],
+  "move:growl": [
+    "assets/moves/Growl.wav"
+  ],
+  "move:guillotine": [
+    "assets/moves/Guillotine.wav"
+  ],
+  "move:gust": [
+    "assets/moves/Gust.wav"
+  ],
+  "move:haze": [
+    "assets/moves/Haze.wav"
+  ],
+  "move:headbutt": [
+    "assets/moves/Headbutt.wav"
+  ],
+  "move:hiddenpower": [
+    "assets/moves/Hidden Power.wav"
+  ],
+  "move:highjumpkick": [
+    "assets/moves/High Jump Kick.wav"
+  ],
+  "move:hornattack": [
+    "assets/moves/Horn Attack.wav"
+  ],
+  "move:horndrill": [
+    "assets/moves/Horn Drill.wav"
+  ],
+  "move:hydropump": [
+    "assets/moves/Hydro Pump.wav"
+  ],
+  "move:hyperbeam": [
+    "assets/moves/Hyper Beam.wav"
+  ],
+  "move:hyperfang": [
+    "assets/moves/Hyper Fang.wav"
+  ],
+  "move:hypnosis": [
+    "assets/moves/Hypnosis.wav"
+  ],
+  "move:icebeam": [
+    "assets/moves/Ice Beam.wav"
+  ],
+  "move:icepunch": [
+    "assets/moves/Ice Punch.wav"
+  ],
+  "move:icywind": [
+    "assets/moves/Icy Wind.wav"
+  ],
+  "move:irontail": [
+    "assets/moves/Iron Tail.wav"
+  ],
+  "move:jumpkick": [
+    "assets/moves/Jump Kick.wav"
+  ],
+  "move:karatechop": [
+    "assets/moves/Karate Chop.wav"
+  ],
+  "move:kinesis": [
+    "assets/moves/Kinesis.wav"
+  ],
+  "move:leechlife": [
+    "assets/moves/Leech Life.wav"
+  ],
+  "move:leechseed": [
+    "assets/moves/Leech Seed.wav"
+  ],
+  "move:leer": [
+    "assets/moves/Leer.wav"
+  ],
+  "move:lick": [
+    "assets/moves/Lick.wav"
+  ],
+  "move:lockon": [
+    "assets/moves/Lock-On.wav"
+  ],
+  "move:lovelykiss": [
+    "assets/moves/Lovely Kiss.wav"
+  ],
+  "move:lowkick": [
+    "assets/moves/Low Kick.wav"
+  ],
+  "move:machpunch": [
+    "assets/moves/Mach Punch.wav"
+  ],
+  "move:magnitude": [
+    "assets/moves/Magnitude.wav"
+  ],
+  "move:meanlook": [
+    "assets/moves/Mean Look.wav"
+  ],
+  "move:megadrain": [
+    "assets/moves/Mega Drain.wav"
+  ],
+  "move:megahorn": [
+    "assets/moves/Megahorn.wav"
+  ],
+  "move:megakick": [
+    "assets/moves/Mega Kick.wav"
+  ],
+  "move:megapunch": [
+    "assets/moves/Mega Punch.wav"
+  ],
+  "move:metalclaw": [
+    "assets/moves/Metal Claw.wav"
+  ],
+  "move:mindreader": [
+    "assets/moves/Mind Reader.wav"
+  ],
+  "move:minimize": [
+    "assets/moves/Minimize.wav"
+  ],
+  "move:mirrorcoat": [
+    "assets/moves/Mirror Coat.wav"
+  ],
+  "move:mudslap": [
+    "assets/moves/Mud-Slap.wav"
+  ],
+  "move:nightmare": [
+    "assets/moves/Nightmare.wav"
+  ],
+  "move:nightshade": [
+    "assets/moves/Night Shade.wav"
+  ],
+  "move:octazooka": [
+    "assets/moves/Octazooka.wav"
+  ],
+  "move:outrage": [
+    "assets/moves/Outrage.wav"
+  ],
+  "move:painsplit": [
+    "assets/moves/Pain Split.wav"
+  ],
+  "move:payday": [
+    "assets/moves/Pay Day.wav"
+  ],
+  "move:peck": [
+    "assets/moves/Peck.wav"
+  ],
+  "move:perishsong": [
+    "assets/moves/Perish Song.wav"
+  ],
+  "move:petaldance": [
+    "assets/moves/Petal Dance.wav"
+  ],
+  "move:pinmissile": [
+    "assets/moves/Pin Missile.wav"
+  ],
+  "move:poisongas": [
+    "assets/moves/Poison Gas.wav"
+  ],
+  "move:poisonpowder": [
+    "assets/moves/Poison Powder.wav"
+  ],
+  "move:poisonsting": [
+    "assets/moves/Poison Sting.wav"
+  ],
+  "move:pound": [
+    "assets/moves/Pound.wav"
+  ],
+  "move:powdersnow": [
+    "assets/moves/Powder Snow.wav"
+  ],
+  "move:present": [
+    "assets/moves/Present.wav"
+  ],
+  "move:psybeam": [
+    "assets/moves/Psybeam.wav"
+  ],
+  "move:psychic": [
+    "assets/moves/Psychic.wav"
+  ],
+  "move:psywave": [
+    "assets/moves/Psywave.wav"
+  ],
+  "move:pursuit": [
+    "assets/moves/Pursuit.wav"
+  ],
+  "move:quickattack": [
+    "assets/moves/Quick Attack.wav"
+  ],
+  "move:rage": [
+    "assets/moves/Rage.wav"
+  ],
+  "move:rapidspin": [
+    "assets/moves/Rapid Spin.wav"
+  ],
+  "move:razorleaf": [
+    "assets/moves/Razor Leaf.wav"
+  ],
+  "move:razorwind": [
+    "assets/moves/Razor Wind.wav"
+  ],
+  "move:return": [
+    "assets/moves/Return.wav"
+  ],
+  "move:reversal": [
+    "assets/moves/Reversal.wav"
+  ],
+  "move:roar": [
+    "assets/moves/Roar.wav"
+  ],
+  "move:rockslide": [
+    "assets/moves/Rock Slide.wav"
+  ],
+  "move:rocksmash": [
+    "assets/moves/Rock Smash.wav"
+  ],
+  "move:rockthrow": [
+    "assets/moves/Rock Throw.wav"
+  ],
+  "move:rollingkick": [
+    "assets/moves/Rolling Kick.wav"
+  ],
+  "move:rollout": [
+    "assets/moves/Rollout.wav"
+  ],
+  "move:sacredfire": [
+    "assets/moves/Sacred Fire.wav"
+  ],
+  "move:sandattack": [
+    "assets/moves/Sand Attack.wav"
+  ],
+  "move:scaryface": [
+    "assets/moves/Scary Face.wav"
+  ],
+  "move:scratch": [
+    "assets/moves/Scratch.wav"
+  ],
+  "move:screech": [
+    "assets/moves/Screech.wav"
+  ],
+  "move:seismictoss": [
+    "assets/moves/Seismic Toss.wav"
+  ],
+  "move:selfdestruct": [
+    "assets/moves/Self-Destruct.wav"
+  ],
+  "move:shadowball": [
+    "assets/moves/Shadow Ball.wav"
+  ],
+  "move:sing": [
+    "assets/moves/Sing.wav"
+  ],
+  "move:skullbash": [
+    "assets/moves/Skull Bash.wav"
+  ],
+  "move:skyattack": [
+    "assets/moves/Sky Attack.wav"
+  ],
+  "move:slam": [
+    "assets/moves/Slam.wav"
+  ],
+  "move:slash": [
+    "assets/moves/Slash.wav"
+  ],
+  "move:sleeppowder": [
+    "assets/moves/Sleep Powder.wav"
+  ],
+  "move:sludge": [
+    "assets/moves/Sludge.wav"
+  ],
+  "move:sludgebomb": [
+    "assets/moves/Sludge Bomb.wav"
+  ],
+  "move:smog": [
+    "assets/moves/Smog.wav"
+  ],
+  "move:smokescreen": [
+    "assets/moves/Smokescreen.wav"
+  ],
+  "move:snore": [
+    "assets/moves/Snore.wav"
+  ],
+  "move:solarbeam": [
+    "assets/moves/Solar Beam.wav"
+  ],
+  "move:sonicboom": [
+    "assets/moves/Sonic Boom.wav"
+  ],
+  "move:spark": [
+    "assets/moves/Spark.wav"
+  ],
+  "move:spiderweb": [
+    "assets/moves/Spider Web.wav"
+  ],
+  "move:spikecannon": [
+    "assets/moves/Spike Cannon.wav"
+  ],
+  "move:spikes": [
+    "assets/moves/Spikes.wav"
+  ],
+  "move:spite": [
+    "assets/moves/Spite.wav"
+  ],
+  "move:spore": [
+    "assets/moves/Spore.wav"
+  ],
+  "move:steelwing": [
+    "assets/moves/Steel Wing.wav"
+  ],
+  "move:stomp": [
+    "assets/moves/Stomp.wav"
+  ],
+  "move:strength": [
+    "assets/moves/Strength.wav"
+  ],
+  "move:stringshot": [
+    "assets/moves/String Shot.wav"
+  ],
+  "move:struggle": [
+    "assets/moves/Struggle.wav"
+  ],
+  "move:stunspore": [
+    "assets/moves/Stun Spore.wav"
+  ],
+  "move:submission": [
+    "assets/moves/Submission.wav"
+  ],
+  "move:superfang": [
+    "assets/moves/Super Fang.wav"
+  ],
+  "move:supersonic": [
+    "assets/moves/Supersonic.wav"
+  ],
+  "move:surf": [
+    "assets/moves/Surf.wav"
+  ],
+  "move:swagger": [
+    "assets/moves/Swagger.wav"
+  ],
+  "move:sweetkiss": [
+    "assets/moves/Sweet Kiss.wav"
+  ],
+  "move:sweetscent": [
+    "assets/moves/Sweet Scent.wav"
+  ],
+  "move:swift": [
+    "assets/moves/Swift.wav"
+  ],
+  "move:tackle": [
+    "assets/moves/Tackle.wav"
+  ],
+  "move:tailwhip": [
+    "assets/moves/Tail Whip.wav"
+  ],
+  "move:takedown": [
+    "assets/moves/Take Down.wav"
+  ],
+  "move:teleport": [
+    "assets/moves/Teleport.wav"
+  ],
+  "move:thief": [
+    "assets/moves/Thief.wav"
+  ],
+  "move:thrash": [
+    "assets/moves/Thrash.wav"
+  ],
+  "move:thunder": [
+    "assets/moves/Thunder.wav"
+  ],
+  "move:thunderbolt": [
+    "assets/moves/Thunderbolt.wav"
+  ],
+  "move:thunderpunch": [
+    "assets/moves/Thunder Punch.wav"
+  ],
+  "move:thundershock": [
+    "assets/moves/Thunder Shock.wav"
+  ],
+  "move:thunderwave": [
+    "assets/moves/Thunder Wave.wav"
+  ],
+  "move:toxic": [
+    "assets/moves/Toxic.wav"
+  ],
+  "move:triattack": [
+    "assets/moves/Tri Attack.wav"
+  ],
+  "move:triplekick": [
+    "assets/moves/Triple Kick.wav"
+  ],
+  "move:twineedle": [
+    "assets/moves/Twineedle.wav"
+  ],
+  "move:twister": [
+    "assets/moves/Twister.wav"
+  ],
+  "move:vinewhip": [
+    "assets/moves/Vine Whip.wav"
+  ],
+  "move:visegrip": [
+    "assets/moves/Vise Grip.wav"
+  ],
+  "move:vitalthrow": [
+    "assets/moves/Vital Throw.wav"
+  ],
+  "move:waterfall": [
+    "assets/moves/Waterfall.wav"
+  ],
+  "move:watergun": [
+    "assets/moves/Water Gun.wav"
+  ],
+  "move:whirlpool": [
+    "assets/moves/Whirlpool.wav"
+  ],
+  "move:whirlwind": [
+    "assets/moves/Whirlwind.wav"
+  ],
+  "move:wingattack": [
+    "assets/moves/Wing Attack.wav"
+  ],
+  "move:wrap": [
+    "assets/moves/Wrap.wav"
+  ],
+  "move:zapcannon": [
+    "assets/moves/Zap Cannon.wav"
+  ],
+  "move_attack": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_34E_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_34F_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_350_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_351_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_352_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_353_INSTR_0000_SND_0000.wav"
+  ],
+  "move_counter": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_359_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_35A_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_35B_INSTR_0000_SND_0000.wav"
+  ],
+  "move_finisher": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_35C_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_35D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_35E_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_360_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_361_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_362_INSTR_0000_SND_0000.wav"
+  ],
+  "move_first": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_344_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_345_INSTR_0000_SND_0000.wav"
+  ],
+  "move_multi": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_363_INSTR_0000_SND_0000.wav"
+  ],
+  "move_repeat": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_35F_INSTR_0000_SND_0000.wav"
+  ],
+  "move_reply": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_346_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_347_INSTR_0000_SND_0000.wav"
+  ],
+  "move_unknown": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_348_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_349_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_34A_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_34B_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_34C_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_34D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4B3_INSTR_0000_SND_0000.wav"
+  ],
+  "nightmare_damage": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_50E_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_50F_INSTR_0000_SND_0000.wav"
+  ],
+  "nightmare_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_50D_INSTR_0000_SND_0000.wav"
+  ],
+  "no_effect": [
+    "assets/no_effect/BANK_3D6_INSTR_0000_SND_0000.wav",
+    "assets/no_effect/BANK_3D7_INSTR_0000_SND_0000.wav",
+    "assets/no_effect/BANK_3D8_INSTR_0000_SND_0000.wav",
+    "assets/no_effect/BANK_3D9_INSTR_0000_SND_0000.wav"
+  ],
+  "no_moves": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_561_INSTR_0000_SND_0000.wav"
+  ],
+  "no_pp": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_562_INSTR_0000_SND_0000.wav"
+  ],
+  "not_very_effective": [
+    "assets/not_very_effective/BANK_389_INSTR_0000_SND_0000.wav",
+    "assets/attack_lighthit/BANK_38A_INSTR_0000_SND_0000.wav",
+    "assets/attack_lighthit/BANK_38B_INSTR_0000_SND_0000.wav",
+    "assets/attack_lighthit/BANK_38C_INSTR_0000_SND_0000.wav"
+  ],
+  "pain_split": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_512_INSTR_0000_SND_0000.wav"
+  ],
+  "perish_0": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_532_INSTR_0000_SND_0000.wav"
+  ],
+  "perish_1": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_531_INSTR_0000_SND_0000.wav"
+  ],
+  "perish_3": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_530_INSTR_0000_SND_0000.wav"
+  ],
+  "perish_switch": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_533_INSTR_0000_SND_0000.wav"
+  ],
+  "pokemon:abra": [
+    "assets/pokemon/Abra.wav"
+  ],
+  "pokemon:aerodactyl": [
+    "assets/pokemon/Aerodactyl.wav"
+  ],
+  "pokemon:aipom": [
+    "assets/pokemon/Aipom.wav"
+  ],
+  "pokemon:alakazam": [
+    "assets/pokemon/Alakazam.wav"
+  ],
+  "pokemon:ampharos": [
+    "assets/pokemon/Ampharos.wav"
+  ],
+  "pokemon:arbok": [
+    "assets/pokemon/Arbok.wav"
+  ],
+  "pokemon:arcanine": [
+    "assets/pokemon/Arcanine.wav"
+  ],
+  "pokemon:ariados": [
+    "assets/pokemon/Ariados.wav"
+  ],
+  "pokemon:articuno": [
+    "assets/pokemon/Articuno.wav"
+  ],
+  "pokemon:azumarill": [
+    "assets/pokemon/Azumarill.wav"
+  ],
+  "pokemon:bayleef": [
+    "assets/pokemon/Bayleef.wav"
+  ],
+  "pokemon:beedrill": [
+    "assets/pokemon/Beedrill.wav"
+  ],
+  "pokemon:bellossom": [
+    "assets/pokemon/Bellossom.wav"
+  ],
+  "pokemon:bellsprout": [
+    "assets/pokemon/Bellsprout.wav"
+  ],
+  "pokemon:blastoise": [
+    "assets/pokemon/Blastoise.wav"
+  ],
+  "pokemon:blissey": [
+    "assets/pokemon/Blissey.wav"
+  ],
+  "pokemon:bulbasaur": [
+    "assets/pokemon/Bulbasaur.wav"
+  ],
+  "pokemon:butterfree": [
+    "assets/pokemon/Butterfree.wav"
+  ],
+  "pokemon:caterpie": [
+    "assets/pokemon/Caterpie.wav"
+  ],
+  "pokemon:celebi": [
+    "assets/pokemon/Celebi.wav"
+  ],
+  "pokemon:chansey": [
+    "assets/pokemon/Chansey.wav"
+  ],
+  "pokemon:charizard": [
+    "assets/pokemon/Charizard.wav"
+  ],
+  "pokemon:charmander": [
+    "assets/pokemon/Charmander.wav"
+  ],
+  "pokemon:charmeleon": [
+    "assets/pokemon/Charmeleon.wav"
+  ],
+  "pokemon:chikorita": [
+    "assets/pokemon/Chikorita.wav"
+  ],
+  "pokemon:chinchou": [
+    "assets/pokemon/Chinchou.wav"
+  ],
+  "pokemon:clefable": [
+    "assets/pokemon/Clefable.wav"
+  ],
+  "pokemon:clefairy": [
+    "assets/pokemon/Clefairy.wav"
+  ],
+  "pokemon:cleffa": [
+    "assets/pokemon/Cleffa.wav"
+  ],
+  "pokemon:cloyster": [
+    "assets/pokemon/Cloyster.wav"
+  ],
+  "pokemon:corsola": [
+    "assets/pokemon/Corsola.wav"
+  ],
+  "pokemon:crobat": [
+    "assets/pokemon/Crobat.wav"
+  ],
+  "pokemon:croconaw": [
+    "assets/pokemon/Croconaw.wav"
+  ],
+  "pokemon:cubone": [
+    "assets/pokemon/Cubone.wav"
+  ],
+  "pokemon:cyndaquil": [
+    "assets/pokemon/Cyndaquil.wav"
+  ],
+  "pokemon:delibird": [
+    "assets/pokemon/Delibird.wav"
+  ],
+  "pokemon:dewgong": [
+    "assets/pokemon/Dewgong.wav"
+  ],
+  "pokemon:diglett": [
+    "assets/pokemon/Diglett.wav"
+  ],
+  "pokemon:ditto": [
+    "assets/pokemon/Ditto.wav"
+  ],
+  "pokemon:dodrio": [
+    "assets/pokemon/Dodrio.wav"
+  ],
+  "pokemon:doduo": [
+    "assets/pokemon/Doduo.wav"
+  ],
+  "pokemon:donphan": [
+    "assets/pokemon/Donphan.wav"
+  ],
+  "pokemon:dragonair": [
+    "assets/pokemon/Dragonair.wav"
+  ],
+  "pokemon:dragonite": [
+    "assets/pokemon/Dragonite.wav"
+  ],
+  "pokemon:dratini": [
+    "assets/pokemon/Dratini.wav"
+  ],
+  "pokemon:drowzee": [
+    "assets/pokemon/Drowzee.wav"
+  ],
+  "pokemon:dugtrio": [
+    "assets/pokemon/Dugtrio.wav"
+  ],
+  "pokemon:dunsparce": [
+    "assets/pokemon/Dunsparce.wav"
+  ],
+  "pokemon:eevee": [
+    "assets/pokemon/Eevee.wav"
+  ],
+  "pokemon:ekans": [
+    "assets/pokemon/Ekans.wav"
+  ],
+  "pokemon:electabuzz": [
+    "assets/pokemon/Electabuzz.wav"
+  ],
+  "pokemon:electrode": [
+    "assets/pokemon/Electrode.wav"
+  ],
+  "pokemon:elekid": [
+    "assets/pokemon/Elekid.wav"
+  ],
+  "pokemon:entei": [
+    "assets/pokemon/Entei.wav"
+  ],
+  "pokemon:espeon": [
+    "assets/pokemon/Espeon.wav"
+  ],
+  "pokemon:exeggcute": [
+    "assets/pokemon/Exeggcute.wav"
+  ],
+  "pokemon:exeggutor": [
+    "assets/pokemon/Exeggutor.wav"
+  ],
+  "pokemon:farfetchd": [
+    "assets/pokemon/Farfetch’d.wav"
+  ],
+  "pokemon:fearow": [
+    "assets/pokemon/Fearow.wav"
+  ],
+  "pokemon:feraligatr": [
+    "assets/pokemon/Feraligatr.wav"
+  ],
+  "pokemon:flaaffy": [
+    "assets/pokemon/Flaaffy.wav"
+  ],
+  "pokemon:flareon": [
+    "assets/pokemon/Flareon.wav"
+  ],
+  "pokemon:forretress": [
+    "assets/pokemon/Forretress.wav"
+  ],
+  "pokemon:furret": [
+    "assets/pokemon/Furret.wav"
+  ],
+  "pokemon:gastly": [
+    "assets/pokemon/Gastly.wav"
+  ],
+  "pokemon:gengar": [
+    "assets/pokemon/Gengar.wav"
+  ],
+  "pokemon:geodude": [
+    "assets/pokemon/Geodude.wav"
+  ],
+  "pokemon:girafarig": [
+    "assets/pokemon/Girafarig.wav"
+  ],
+  "pokemon:gligar": [
+    "assets/pokemon/Gligar.wav"
+  ],
+  "pokemon:gloom": [
+    "assets/pokemon/Gloom.wav"
+  ],
+  "pokemon:golbat": [
+    "assets/pokemon/Golbat.wav"
+  ],
+  "pokemon:goldeen": [
+    "assets/pokemon/Goldeen.wav"
+  ],
+  "pokemon:golduck": [
+    "assets/pokemon/Golduck.wav"
+  ],
+  "pokemon:golem": [
+    "assets/pokemon/Golem.wav"
+  ],
+  "pokemon:granbull": [
+    "assets/pokemon/Granbull.wav"
+  ],
+  "pokemon:graveler": [
+    "assets/pokemon/Graveler.wav"
+  ],
+  "pokemon:grimer": [
+    "assets/pokemon/Grimer.wav"
+  ],
+  "pokemon:growlithe": [
+    "assets/pokemon/Growlithe.wav"
+  ],
+  "pokemon:gyarados": [
+    "assets/pokemon/Gyarados.wav"
+  ],
+  "pokemon:haunter": [
+    "assets/pokemon/Haunter.wav"
+  ],
+  "pokemon:heracross": [
+    "assets/pokemon/Heracross.wav"
+  ],
+  "pokemon:hitmonchan": [
+    "assets/pokemon/Hitmonchan.wav"
+  ],
+  "pokemon:hitmonlee": [
+    "assets/pokemon/Hitmonlee.wav"
+  ],
+  "pokemon:hitmontop": [
+    "assets/pokemon/Hitmontop.wav"
+  ],
+  "pokemon:hooh": [
+    "assets/pokemon/Ho-Oh.wav"
+  ],
+  "pokemon:hoothoot": [
+    "assets/pokemon/Hoothoot.wav"
+  ],
+  "pokemon:hoppip": [
+    "assets/pokemon/Hoppip.wav"
+  ],
+  "pokemon:horsea": [
+    "assets/pokemon/Horsea.wav"
+  ],
+  "pokemon:houndoom": [
+    "assets/pokemon/Houndoom.wav"
+  ],
+  "pokemon:houndour": [
+    "assets/pokemon/Houndour.wav"
+  ],
+  "pokemon:hypno": [
+    "assets/pokemon/Hypno.wav"
+  ],
+  "pokemon:igglybuff": [
+    "assets/pokemon/Igglybuff.wav"
+  ],
+  "pokemon:ivysaur": [
+    "assets/pokemon/Ivysaur.wav"
+  ],
+  "pokemon:jigglypuff": [
+    "assets/pokemon/Jigglypuff.wav"
+  ],
+  "pokemon:jolteon": [
+    "assets/pokemon/Jolteon.wav"
+  ],
+  "pokemon:jumpluff": [
+    "assets/pokemon/Jumpluff.wav"
+  ],
+  "pokemon:jynx": [
+    "assets/pokemon/Jynx.wav"
+  ],
+  "pokemon:kabuto": [
+    "assets/pokemon/Kabuto.wav"
+  ],
+  "pokemon:kabutops": [
+    "assets/pokemon/Kabutops.wav"
+  ],
+  "pokemon:kadabra": [
+    "assets/pokemon/Kadabra.wav"
+  ],
+  "pokemon:kakuna": [
+    "assets/pokemon/Kakuna.wav"
+  ],
+  "pokemon:kangaskhan": [
+    "assets/pokemon/Kangaskhan.wav"
+  ],
+  "pokemon:kingdra": [
+    "assets/pokemon/Kingdra.wav"
+  ],
+  "pokemon:kingler": [
+    "assets/pokemon/Kingler.wav"
+  ],
+  "pokemon:koffing": [
+    "assets/pokemon/Koffing.wav"
+  ],
+  "pokemon:krabby": [
+    "assets/pokemon/Krabby.wav"
+  ],
+  "pokemon:lanturn": [
+    "assets/pokemon/Lanturn.wav"
+  ],
+  "pokemon:lapras": [
+    "assets/pokemon/Lapras.wav"
+  ],
+  "pokemon:larvitar": [
+    "assets/pokemon/Larvitar.wav"
+  ],
+  "pokemon:ledian": [
+    "assets/pokemon/Ledian.wav"
+  ],
+  "pokemon:ledyba": [
+    "assets/pokemon/Ledyba.wav"
+  ],
+  "pokemon:lickitung": [
+    "assets/pokemon/Lickitung.wav"
+  ],
+  "pokemon:lugia": [
+    "assets/pokemon/Lugia.wav"
+  ],
+  "pokemon:machamp": [
+    "assets/pokemon/Machamp.wav"
+  ],
+  "pokemon:machoke": [
+    "assets/pokemon/Machoke.wav"
+  ],
+  "pokemon:machop": [
+    "assets/pokemon/Machop.wav"
+  ],
+  "pokemon:magby": [
+    "assets/pokemon/Magby.wav"
+  ],
+  "pokemon:magcargo": [
+    "assets/pokemon/Magcargo.wav"
+  ],
+  "pokemon:magikarp": [
+    "assets/pokemon/Magikarp.wav"
+  ],
+  "pokemon:magmar": [
+    "assets/pokemon/Magmar.wav"
+  ],
+  "pokemon:magnemite": [
+    "assets/pokemon/Magnemite.wav"
+  ],
+  "pokemon:magneton": [
+    "assets/pokemon/Magneton.wav"
+  ],
+  "pokemon:mankey": [
+    "assets/pokemon/Mankey.wav"
+  ],
+  "pokemon:mantine": [
+    "assets/pokemon/Mantine.wav"
+  ],
+  "pokemon:mareep": [
+    "assets/pokemon/Mareep.wav"
+  ],
+  "pokemon:marill": [
+    "assets/pokemon/Marill.wav"
+  ],
+  "pokemon:marowak": [
+    "assets/pokemon/Marowak.wav"
+  ],
+  "pokemon:meganium": [
+    "assets/pokemon/Meganium.wav"
+  ],
+  "pokemon:meowth": [
+    "assets/pokemon/Meowth.wav"
+  ],
+  "pokemon:metapod": [
+    "assets/pokemon/Metapod.wav"
+  ],
+  "pokemon:mew": [
+    "assets/pokemon/Mew.wav"
+  ],
+  "pokemon:mewtwo": [
+    "assets/pokemon/Mewtwo.wav"
+  ],
+  "pokemon:miltank": [
+    "assets/pokemon/Miltank.wav"
+  ],
+  "pokemon:misdreavus": [
+    "assets/pokemon/Misdreavus.wav"
+  ],
+  "pokemon:moltres": [
+    "assets/pokemon/Moltres.wav"
+  ],
+  "pokemon:mrmime": [
+    "assets/pokemon/Mr. Mime.wav"
+  ],
+  "pokemon:muk": [
+    "assets/pokemon/Muk.wav"
+  ],
+  "pokemon:murkrow": [
+    "assets/pokemon/Murkrow.wav"
+  ],
+  "pokemon:natu": [
+    "assets/pokemon/Natu.wav"
+  ],
+  "pokemon:nidoking": [
+    "assets/pokemon/Nidoking.wav"
+  ],
+  "pokemon:nidoqueen": [
+    "assets/pokemon/Nidoqueen.wav"
+  ],
+  "pokemon:nidoranf": [
+    "assets/pokemon/Nidoran-F.wav"
+  ],
+  "pokemon:nidoranm": [
+    "assets/pokemon/Nidoran-M.wav"
+  ],
+  "pokemon:nidorina": [
+    "assets/pokemon/Nidorina.wav"
+  ],
+  "pokemon:nidorino": [
+    "assets/pokemon/Nidorino.wav"
+  ],
+  "pokemon:ninetales": [
+    "assets/pokemon/Ninetales.wav"
+  ],
+  "pokemon:noctowl": [
+    "assets/pokemon/Noctowl.wav"
+  ],
+  "pokemon:octillery": [
+    "assets/pokemon/Octillery.wav"
+  ],
+  "pokemon:oddish": [
+    "assets/pokemon/Oddish.wav"
+  ],
+  "pokemon:omanyte": [
+    "assets/pokemon/Omanyte.wav"
+  ],
+  "pokemon:omastar": [
+    "assets/pokemon/Omastar.wav"
+  ],
+  "pokemon:onix": [
+    "assets/pokemon/Onix.wav"
+  ],
+  "pokemon:paras": [
+    "assets/pokemon/Paras.wav"
+  ],
+  "pokemon:parasect": [
+    "assets/pokemon/Parasect.wav"
+  ],
+  "pokemon:persian": [
+    "assets/pokemon/Persian.wav"
+  ],
+  "pokemon:phanpy": [
+    "assets/pokemon/Phanpy.wav"
+  ],
+  "pokemon:pichu": [
+    "assets/pokemon/Pichu.wav"
+  ],
+  "pokemon:pidgeot": [
+    "assets/pokemon/Pidgeot.wav"
+  ],
+  "pokemon:pidgeotto": [
+    "assets/pokemon/Pidgeotto.wav"
+  ],
+  "pokemon:pidgey": [
+    "assets/pokemon/Pidgey.wav"
+  ],
+  "pokemon:pikachu": [
+    "assets/pokemon/Pikachu.wav"
+  ],
+  "pokemon:piloswine": [
+    "assets/pokemon/Piloswine.wav"
+  ],
+  "pokemon:pineco": [
+    "assets/pokemon/Pineco.wav"
+  ],
+  "pokemon:pinsir": [
+    "assets/pokemon/Pinsir.wav"
+  ],
+  "pokemon:politoed": [
+    "assets/pokemon/Politoed.wav"
+  ],
+  "pokemon:poliwag": [
+    "assets/pokemon/Poliwag.wav"
+  ],
+  "pokemon:poliwhirl": [
+    "assets/pokemon/Poliwhirl.wav"
+  ],
+  "pokemon:poliwrath": [
+    "assets/pokemon/Poliwrath.wav"
+  ],
+  "pokemon:ponyta": [
+    "assets/pokemon/Ponyta.wav"
+  ],
+  "pokemon:porygon": [
+    "assets/pokemon/Porygon.wav"
+  ],
+  "pokemon:porygon2": [
+    "assets/pokemon/Porygon2.wav"
+  ],
+  "pokemon:primeape": [
+    "assets/pokemon/Primeape.wav"
+  ],
+  "pokemon:psyduck": [
+    "assets/pokemon/Psyduck.wav"
+  ],
+  "pokemon:pupitar": [
+    "assets/pokemon/Pupitar.wav"
+  ],
+  "pokemon:quagsire": [
+    "assets/pokemon/Quagsire.wav"
+  ],
+  "pokemon:quilava": [
+    "assets/pokemon/Quilava.wav"
+  ],
+  "pokemon:qwilfish": [
+    "assets/pokemon/Qwilfish.wav"
+  ],
+  "pokemon:raichu": [
+    "assets/pokemon/Raichu.wav"
+  ],
+  "pokemon:raikou": [
+    "assets/pokemon/Raikou.wav"
+  ],
+  "pokemon:rapidash": [
+    "assets/pokemon/Rapidash.wav"
+  ],
+  "pokemon:raticate": [
+    "assets/pokemon/Raticate.wav"
+  ],
+  "pokemon:rattata": [
+    "assets/pokemon/Rattata.wav"
+  ],
+  "pokemon:remoraid": [
+    "assets/pokemon/Remoraid.wav"
+  ],
+  "pokemon:rhydon": [
+    "assets/pokemon/Rhydon.wav"
+  ],
+  "pokemon:rhyhorn": [
+    "assets/pokemon/Rhyhorn.wav"
+  ],
+  "pokemon:sandshrew": [
+    "assets/pokemon/Sandshrew.wav"
+  ],
+  "pokemon:sandslash": [
+    "assets/pokemon/Sandslash.wav"
+  ],
+  "pokemon:scizor": [
+    "assets/pokemon/Scizor.wav"
+  ],
+  "pokemon:scyther": [
+    "assets/pokemon/Scyther.wav"
+  ],
+  "pokemon:seadra": [
+    "assets/pokemon/Seadra.wav"
+  ],
+  "pokemon:seaking": [
+    "assets/pokemon/Seaking.wav"
+  ],
+  "pokemon:seel": [
+    "assets/pokemon/Seel.wav"
+  ],
+  "pokemon:sentret": [
+    "assets/pokemon/Sentret.wav"
+  ],
+  "pokemon:shellder": [
+    "assets/pokemon/Shellder.wav"
+  ],
+  "pokemon:shuckle": [
+    "assets/pokemon/Shuckle.wav"
+  ],
+  "pokemon:skarmory": [
+    "assets/pokemon/Skarmory.wav"
+  ],
+  "pokemon:skiploom": [
+    "assets/pokemon/Skiploom.wav"
+  ],
+  "pokemon:slowbro": [
+    "assets/pokemon/Slowbro.wav"
+  ],
+  "pokemon:slowking": [
+    "assets/pokemon/Slowking.wav"
+  ],
+  "pokemon:slowpoke": [
+    "assets/pokemon/Slowpoke.wav"
+  ],
+  "pokemon:slugma": [
+    "assets/pokemon/Slugma.wav"
+  ],
+  "pokemon:smeargle": [
+    "assets/pokemon/Smeargle.wav"
+  ],
+  "pokemon:smoochum": [
+    "assets/pokemon/Smoochum.wav"
+  ],
+  "pokemon:sneasel": [
+    "assets/pokemon/Sneasel.wav"
+  ],
+  "pokemon:snorlax": [
+    "assets/pokemon/Snorlax.wav"
+  ],
+  "pokemon:snubbull": [
+    "assets/pokemon/Snubbull.wav"
+  ],
+  "pokemon:spearow": [
+    "assets/pokemon/Spearow.wav"
+  ],
+  "pokemon:spinarak": [
+    "assets/pokemon/Spinarak.wav"
+  ],
+  "pokemon:squirtle": [
+    "assets/pokemon/Squirtle.wav"
+  ],
+  "pokemon:stantler": [
+    "assets/pokemon/Stantler.wav"
+  ],
+  "pokemon:starmie": [
+    "assets/pokemon/Starmie.wav"
+  ],
+  "pokemon:staryu": [
+    "assets/pokemon/Staryu.wav"
+  ],
+  "pokemon:steelix": [
+    "assets/pokemon/Steelix.wav"
+  ],
+  "pokemon:sudowoodo": [
+    "assets/pokemon/Sudowoodo.wav"
+  ],
+  "pokemon:suicune": [
+    "assets/pokemon/Suicune.wav"
+  ],
+  "pokemon:sunflora": [
+    "assets/pokemon/Sunflora.wav"
+  ],
+  "pokemon:sunkern": [
+    "assets/pokemon/Sunkern.wav"
+  ],
+  "pokemon:swinub": [
+    "assets/pokemon/Swinub.wav"
+  ],
+  "pokemon:tangela": [
+    "assets/pokemon/Tangela.wav"
+  ],
+  "pokemon:tauros": [
+    "assets/pokemon/Tauros.wav"
+  ],
+  "pokemon:teddiursa": [
+    "assets/pokemon/Teddiursa.wav"
+  ],
+  "pokemon:tentacool": [
+    "assets/pokemon/Tentacool.wav"
+  ],
+  "pokemon:tentacruel": [
+    "assets/pokemon/Tentacruel.wav"
+  ],
+  "pokemon:togepi": [
+    "assets/pokemon/Togepi.wav"
+  ],
+  "pokemon:togetic": [
+    "assets/pokemon/Togetic.wav"
+  ],
+  "pokemon:totodile": [
+    "assets/pokemon/Totodile.wav"
+  ],
+  "pokemon:typhlosion": [
+    "assets/pokemon/Typhlosion.wav"
+  ],
+  "pokemon:tyranitar": [
+    "assets/pokemon/Tyranitar.wav"
+  ],
+  "pokemon:tyrogue": [
+    "assets/pokemon/Tyrogue.wav"
+  ],
+  "pokemon:umbreon": [
+    "assets/pokemon/Umbreon.wav"
+  ],
+  "pokemon:unown": [
+    "assets/pokemon/Unown.wav"
+  ],
+  "pokemon:ursaring": [
+    "assets/pokemon/Ursaring.wav"
+  ],
+  "pokemon:vaporeon": [
+    "assets/pokemon/Vaporeon.wav"
+  ],
+  "pokemon:venomoth": [
+    "assets/pokemon/Venomoth.wav"
+  ],
+  "pokemon:venonat": [
+    "assets/pokemon/Venonat.wav"
+  ],
+  "pokemon:venusaur": [
+    "assets/pokemon/Venusaur.wav"
+  ],
+  "pokemon:victreebel": [
+    "assets/pokemon/Victreebel.wav"
+  ],
+  "pokemon:vileplume": [
+    "assets/pokemon/Vileplume.wav"
+  ],
+  "pokemon:voltorb": [
+    "assets/pokemon/Voltorb.wav"
+  ],
+  "pokemon:vulpix": [
+    "assets/pokemon/Vulpix.wav"
+  ],
+  "pokemon:wartortle": [
+    "assets/pokemon/Wartortle.wav"
+  ],
+  "pokemon:weedle": [
+    "assets/pokemon/Weedle.wav"
+  ],
+  "pokemon:weepinbell": [
+    "assets/pokemon/Weepinbell.wav"
+  ],
+  "pokemon:weezing": [
+    "assets/pokemon/Weezing.wav"
+  ],
+  "pokemon:wigglytuff": [
+    "assets/pokemon/Wigglytuff.wav"
+  ],
+  "pokemon:wobbuffet": [
+    "assets/pokemon/Wobbuffet.wav"
+  ],
+  "pokemon:wooper": [
+    "assets/pokemon/Wooper.wav"
+  ],
+  "pokemon:xatu": [
+    "assets/pokemon/Xatu.wav"
+  ],
+  "pokemon:yanma": [
+    "assets/pokemon/Yanma.wav"
+  ],
+  "pokemon:zapdos": [
+    "assets/pokemon/Zapdos.wav"
+  ],
+  "pokemon:zubat": [
+    "assets/pokemon/Zubat.wav"
+  ],
+  "pp_drained": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_553_INSTR_0000_SND_0000.wav"
+  ],
+  "present_fail": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_54F_INSTR_0000_SND_0000.wav"
+  ],
+  "present_heal": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_554_INSTR_0000_SND_0000.wav"
+  ],
+  "protect": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_540_INSTR_0000_SND_0000.wav"
+  ],
+  "rage": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_503_INSTR_0000_SND_0000.wav"
+  ],
+  "rain_continues": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Weather/BANK_521_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Weather/BANK_522_INSTR_0000_SND_0000.wav"
+  ],
+  "rain_end": [
+    "assets/rain_end/BANK_4A8_INSTR_0000_SND_0000.wav",
+    "assets/rain_end/BANK_523_INSTR_0000_SND_0000.wav"
+  ],
+  "rain_start": [
+    "assets/rain_start/BANK_4A2_INSTR_0000_SND_0000.wav",
+    "assets/rain_start/BANK_4A3_INSTR_0000_SND_0000.wav",
+    "assets/rain_start/BANK_51F_INSTR_0000_SND_0000.wav",
+    "assets/rain_start/BANK_520_INSTR_0000_SND_0000.wav"
+  ],
+  "reaction": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_354_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_355_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_356_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_357_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General/BANK_358_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4AB_INSTR_0000_SND_0000.wav"
+  ],
+  "reflect_end": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4D4_INSTR_0000_SND_0000.wav"
+  ],
+  "reflect_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4D2_INSTR_0000_SND_0000.wav"
+  ],
+  "residual": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4F3_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4F4_INSTR_0000_SND_0000.wav"
+  ],
+  "rest": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4C1_INSTR_0000_SND_0000.wav"
+  ],
+  "safeguard_block": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_537_INSTR_0000_SND_0000.wav"
+  ],
+  "safeguard_end": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_538_INSTR_0000_SND_0000.wav"
+  ],
+  "safeguard_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_536_INSTR_0000_SND_0000.wav"
+  ],
+  "sand_continues": [
+    "assets/sand_start/BANK_529_INSTR_0000_SND_0000.wav",
+    "assets/sand_start/BANK_52C_INSTR_0000_SND_0000.wav"
+  ],
+  "sand_damage": [
+    "assets/sand_start/BANK_52A_INSTR_0000_SND_0000.wav",
+    "assets/sand_start/BANK_52D_INSTR_0000_SND_0000.wav"
+  ],
+  "sand_end": [
+    "assets/sand_end/BANK_4A9_INSTR_0000_SND_0000.wav",
+    "assets/sand_end/BANK_52B_INSTR_0000_SND_0000.wav"
+  ],
+  "sand_start": [
+    "assets/sand_start/BANK_4A4_INSTR_0000_SND_0000.wav",
+    "assets/sand_start/BANK_4A5_INSTR_0000_SND_0000.wav",
+    "assets/sand_start/BANK_528_INSTR_0000_SND_0000.wav"
+  ],
+  "score_11": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_455_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_470_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_47B_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_48C_INSTR_0000_SND_0000.wav"
+  ],
+  "score_12": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_47A_INSTR_0000_SND_0000.wav"
+  ],
+  "score_13": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_479_INSTR_0000_SND_0000.wav"
+  ],
+  "score_21": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_478_INSTR_0000_SND_0000.wav"
+  ],
+  "score_22": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_477_INSTR_0000_SND_0000.wav"
+  ],
+  "score_23": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_476_INSTR_0000_SND_0000.wav"
+  ],
+  "score_31": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_475_INSTR_0000_SND_0000.wav"
+  ],
+  "score_32": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_474_INSTR_0000_SND_0000.wav"
+  ],
+  "send": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3FF_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_401_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_402_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_404_INSTR_0000_SND_0000.wav"
+  ],
+  "send_behind": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3FD_INSTR_0000_SND_0000.wav"
+  ],
+  "send_brn": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3F5_INSTR_0000_SND_0000.wav"
+  ],
+  "send_frz": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3F2_INSTR_0000_SND_0000.wav"
+  ],
+  "send_hazard": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_407_INSTR_0000_SND_0000.wav"
+  ],
+  "send_last": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3EF_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3F0_INSTR_0000_SND_0000.wav"
+  ],
+  "send_low": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3F6_INSTR_0000_SND_0000.wav"
+  ],
+  "send_opportunity": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3F8_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3F9_INSTR_0000_SND_0000.wav"
+  ],
+  "send_psn": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3F4_INSTR_0000_SND_0000.wav"
+  ],
+  "send_return": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_400_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_403_INSTR_0000_SND_0000.wav"
+  ],
+  "send_slp": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3F1_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3F3_INSTR_0000_SND_0000.wav"
+  ],
+  "send_spikes": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_405_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_406_INSTR_0000_SND_0000.wav"
+  ],
+  "send_strong": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3FA_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3FB_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3FC_INSTR_0000_SND_0000.wav"
+  ],
+  "send_weakened": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3F7_INSTR_0000_SND_0000.wav"
+  ],
+  "sketch": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_563_INSTR_0000_SND_0000.wav"
+  ],
+  "spikes": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_53F_INSTR_0000_SND_0000.wav"
+  ],
+  "spin_seed": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_550_INSTR_0000_SND_0000.wav"
+  ],
+  "spin_spikes": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_551_INSTR_0000_SND_0000.wav"
+  ],
+  "splash": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_50A_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_50B_INSTR_0000_SND_0000.wav"
+  ],
+  "stat_change": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3B7_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3B8_INSTR_0000_SND_0000.wav"
+  ],
+  "status_brn": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3C7_INSTR_0000_SND_0000.wav"
+  ],
+  "status_confusion": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3C5_INSTR_0000_SND_0000.wav"
+  ],
+  "status_frz": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3C3_INSTR_0000_SND_0000.wav"
+  ],
+  "status_par": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3C4_INSTR_0000_SND_0000.wav"
+  ],
+  "status_psn": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3C6_INSTR_0000_SND_0000.wav"
+  ],
+  "status_slp": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3C1_INSTR_0000_SND_0000.wav"
+  ],
+  "status_slp_again": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3C2_INSTR_0000_SND_0000.wav"
+  ],
+  "status_tox": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3DA_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3DB_INSTR_0000_SND_0000.wav"
+  ],
+  "sub_end": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4DC_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4DD_INSTR_0000_SND_0000.wav"
+  ],
+  "sub_hit": [
+    "assets/sub_hit/BANK_3BF_INSTR_0000_SND_0000.wav",
+    "assets/sub_hit/BANK_3C0_INSTR_0000_SND_0000.wav"
+  ],
+  "sub_start": [
+    "assets/sub_start/BANK_4FC_INSTR_0000_SND_0000.wav"
+  ],
+  "success": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_3B5_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_3B6_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_3C8_INSTR_0000_SND_0000.wav"
+  ],
+  "sun_continues": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Weather/BANK_525_INSTR_0000_SND_0000.wav",
+    "assets/sun_start/BANK_527_INSTR_0000_SND_0000.wav"
+  ],
+  "sun_end": [
+    "assets/sun_end/BANK_4AA_INSTR_0000_SND_0000.wav",
+    "assets/sun_end/BANK_526_INSTR_0000_SND_0000.wav"
+  ],
+  "sun_start": [
+    "assets/sun_start/BANK_4A6_INSTR_0000_SND_0000.wav",
+    "assets/sun_start/BANK_4A7_INSTR_0000_SND_0000.wav",
+    "assets/sun_start/BANK_524_INSTR_0000_SND_0000.wav"
+  ],
+  "supereffective": [
+    "assets/supereffective/BANK_382_INSTR_0000_SND_0000.wav",
+    "assets/supereffective/BANK_383_INSTR_0000_SND_0000.wav",
+    "assets/supereffective/BANK_384_INSTR_0000_SND_0000.wav",
+    "assets/supereffective/BANK_385_INSTR_0000_SND_0000.wav",
+    "assets/supereffective/BANK_386_INSTR_0000_SND_0000.wav",
+    "assets/supereffective/BANK_387_INSTR_0000_SND_0000.wav",
+    "assets/supereffective/BANK_388_INSTR_0000_SND_0000.wav"
+  ],
+  "survived": [
+    "assets/endured_hit/BANK_549_INSTR_0000_SND_0000.wav"
+  ],
+  "swagger": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_566_INSTR_0000_SND_0000.wav"
+  ],
+  "switch": [
+    "assets/switch/BANK_364_INSTR_0000_SND_0000.wav",
+    "assets/switch/BANK_365_INSTR_0000_SND_0000.wav",
+    "assets/switch/BANK_366_INSTR_0000_SND_0000.wav",
+    "assets/switch/BANK_367_INSTR_0000_SND_0000.wav",
+    "assets/switch/BANK_368_INSTR_0000_SND_0000.wav",
+    "assets/switch/BANK_369_INSTR_0000_SND_0000.wav"
+  ],
+  "switch_again": [
+    "assets/switch_again/BANK_36A_INSTR_0000_SND_0000.wav",
+    "assets/switch_again/BANK_36B_INSTR_0000_SND_0000.wav"
+  ],
+  "switch_bad": [
+    "assets/not_very_effective/BANK_379_INSTR_0000_SND_0000.wav",
+    "assets/not_very_effective/BANK_37A_INSTR_0000_SND_0000.wav"
+  ],
+  "switch_baton_pass": [
+    "assets/switch_baton_pass/BANK_36F_INSTR_0000_SND_0000.wav",
+    "assets/switch/BANK_370_INSTR_0000_SND_0000.wav"
+  ],
+  "switch_blown": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_54B_INSTR_0000_SND_0000.wav"
+  ],
+  "switch_double": [
+    "assets/switch_double/BANK_36C_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Switch/BANK_36D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Switch/BANK_36E_INSTR_0000_SND_0000.wav"
+  ],
+  "switch_flee": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_54A_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_54C_INSTR_0000_SND_0000.wav"
+  ],
+  "switch_forced": [
+    "assets/switch_forced/BANK_372_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_408_INSTR_0000_SND_0000.wav"
+  ],
+  "switch_replace": [
+    "assets/switch/BANK_371_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Pok‚mon Sent Out/BANK_3FE_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4B4_INSTR_0000_SND_0000.wav"
+  ],
+  "time_almost": [
+    "assets/time_almost/BANK_569_INSTR_0000_SND_0000.wav"
+  ],
+  "time_half": [
+    "assets/time_half/BANK_568_INSTR_0000_SND_0000.wav"
+  ],
+  "time_out": [
+    "assets/time_out/BANK_56A_INSTR_0000_SND_0000.wav"
+  ],
+  "time_plenty": [
+    "assets/time_plenty/BANK_567_INSTR_0000_SND_0000.wav"
+  ],
+  "transform": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4FB_INSTR_0000_SND_0000.wav"
+  ],
+  "trap_damage": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4DE_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4DF_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4E0_INSTR_0000_SND_0000.wav"
+  ],
+  "trap_end": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4E2_INSTR_0000_SND_0000.wav"
+  ],
+  "trap_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_4E1_INSTR_0000_SND_0000.wav"
+  ],
+  "trapped": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_516_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_517_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_behind": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_46B_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_46C_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_boost": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_463_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_4D6_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_close": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_454_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_47C_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_471_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_different": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_491_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_492_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_497_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_doubleko": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4A1_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_early": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_444_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_448_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_449_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_47F_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_481_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_end": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_46D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_46E_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_46F_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_472_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_473_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_482_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_fresh": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_44A_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_44B_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_44C_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_frz": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_48F_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_490_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_gap": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_44D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_44E_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_general": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_429_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_42A_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_42B_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_42C_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_42D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_42E_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_42F_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_430_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_431_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_432_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_437_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_438_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_439_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_43A_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_43B_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_43D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_43E_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_440_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_441_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_45A_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_47E_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_480_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_483_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_heavy": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_45C_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_45D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_45E_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_45F_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_460_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_idle": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_426_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_427_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_428_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_level": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_465_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_466_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_493_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_494_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_495_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_496_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_low": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_44F_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_450_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_451_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_miss": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_461_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_miss_again": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_462_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_ohko": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_46A_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_opening": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_442_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_443_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_445_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_446_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_447_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_quiet": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_452_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_453_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_457_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_458_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_459_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_45B_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_slp": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_48D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_48E_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_start": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_433_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_434_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_435_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_436_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_43C_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4AC_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4AD_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4AE_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4AF_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4B0_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4B1_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4B2_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_stats": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_464_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_surprise": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_456_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_469_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_4A0_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_sweep": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_467_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_468_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_47D_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_switch": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_49D_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_49E_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_49F_INSTR_0000_SND_0000.wav"
+  ],
+  "turn_tip": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_498_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_499_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_49A_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_49B_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/General Commentary/BANK_49C_INSTR_0000_SND_0000.wav"
+  ],
+  "type_change": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_52F_INSTR_0000_SND_0000.wav"
+  ],
+  "unboost_accuracy": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3E0_INSTR_0000_SND_0000.wav"
+  ],
+  "unboost_again": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3BD_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3BE_INSTR_0000_SND_0000.wav",
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3E3_INSTR_0000_SND_0000.wav"
+  ],
+  "unboost_atk": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3DC_INSTR_0000_SND_0000.wav"
+  ],
+  "unboost_def": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3DD_INSTR_0000_SND_0000.wav"
+  ],
+  "unboost_evasion": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3E1_INSTR_0000_SND_0000.wav"
+  ],
+  "unboost_multi": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3E4_INSTR_0000_SND_0000.wav"
+  ],
+  "unboost_spa": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3DE_INSTR_0000_SND_0000.wav"
+  ],
+  "unboost_spd": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3DF_INSTR_0000_SND_0000.wav"
+  ],
+  "unboost_spe": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/Status Effects and Stat Change/BANK_3E2_INSTR_0000_SND_0000.wav"
+  ],
+  "whirlpool": [
+    "assets_raw/Pok‚mon Stadium 2 - Announcer - Battle Commentary/Move Effects/BANK_552_INSTR_0000_SND_0000.wav"
+  ]
 }

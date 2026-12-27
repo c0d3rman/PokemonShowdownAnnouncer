@@ -1,0 +1,268 @@
+# Cue followed by hexadecimal BANK numbers in the Stadium 2 commentary dump.
+# Inclusive ranges use a hyphen. One cue per recording. See docs/coverage.md.
+
+# Attacking
+move_first 344 345
+move_reply 346 347
+move_unknown 348-34D 4B3
+move_attack 34E-353
+reaction 354-358 4AB
+move_counter 359-35B
+move_finisher 35C-35E 360-362
+move_repeat 35F
+move_multi 363
+switch 364-369
+switch_again 36A 36B
+switch_double 36C-36E
+switch_baton_pass 36F 370
+switch_replace 371 3FE 4B4
+switch_forced 372 408
+switch_bad 379 37A
+attack_strong 38D-393
+attack_crit_super 373-378
+attack_crit 37B-380
+attack_ohko 3B2-3B4
+supereffective 382-388
+not_very_effective 389-38C
+attack_lighthit 399-39D
+attack_weak_super 3A9-3AB
+attack 381 394-398 3A1 3BC
+attack_strong_firstturn 39E-3A0
+attack_redhealth 3A4-3A8
+attack_strong_nve 3AC-3B1
+success 3B5 3B6 3C8
+stat_change 3B7 3B8
+fail 3B9 3BA 3C9 3CA
+fail_again 3BB 3CB 3CC
+unboost_again 3BD 3BE 3E3
+sub_hit 3BF 3C0
+status_slp 3C1
+status_slp_again 3C2
+status_frz 3C3
+status_par 3C4
+status_confusion 3C5
+status_psn 3C6
+status_brn 3C7
+miss 3CD-3CF 3D2 3D3
+miss_again 3D0 3D1 3D4 3D5
+no_effect 3D6-3D9
+status_tox 3DA 3DB
+unboost_atk 3DC
+unboost_def 3DD
+unboost_spa 3DE
+unboost_spd 3DF
+unboost_accuracy 3E0
+unboost_evasion 3E1
+unboost_spe 3E2
+unboost_multi 3E4
+blocked 3E5-3E9
+
+# Send-outs and knockouts
+battle_end 3EA
+send_last 3EF 3F0
+send_frz 3F2
+send_slp 3F1 3F3
+send_psn 3F4
+send_brn 3F5
+send_low 3F6
+send_weakened 3F7
+send_opportunity 3F8 3F9
+send_strong 3FA-3FC
+send_behind 3FD
+send 3FF 401 402 404
+send_return 400 403
+send_spikes 405 406
+send_hazard 407
+ko 3A3 409-40F
+ko_ohko 410-413
+ko_easy 414 415
+ko_level 416
+ko_firstturn 417 418
+ko_firstturn_ohko 419
+ko_longlived 41A 41B
+ko_lighthit 41C
+ko_double 41D 41E 422
+ko_self 41F
+ko_last 423-425
+
+# Situation between turns
+turn_idle 426-428
+turn_general 429-432 437-43B 43D 43E 440 441 45A 47E 480 483
+turn_start 433-436 43C 4AC-4B2
+turn_opening 442 443 445-447
+turn_early 444 448 449 47F 481
+turn_fresh 44A-44C
+turn_gap 44D 44E
+turn_low 44F-451
+turn_close 454 47C 471
+turn_quiet 452 453 457-459 45B
+turn_heavy 45C-460
+turn_miss 461
+turn_miss_again 462
+turn_boost 463 4D6
+turn_stats 464
+turn_level 465 466 493-496
+turn_sweep 467 468 47D
+turn_surprise 456 469 4A0
+turn_ohko 46A
+turn_behind 46B 46C
+turn_end 46D-46F 472 473 482
+score_32 474
+score_31 475
+score_23 476
+score_22 477
+score_21 478
+score_13 479
+score_12 47A
+score_11 455 470 47B 48C
+ko_next 484-489
+ko_remaining 48A 48B
+turn_slp 48D 48E
+turn_frz 48F 490
+turn_different 491 492 497
+turn_tip 498-49C
+turn_switch 49D-49F
+turn_doubleko 4A1
+
+# Recovery and stat changes
+cure_slp 4BC
+cure_slp_long 4BD
+cure_slp_quick 4BE
+cure_frz 4BF
+heal 4C0
+rest 4C1
+cure 4C2
+boost_atk 4C3 4CA
+boost_def 4C4 4CB
+boost_spe 4C5 4CC
+boost_spa 4C6 4CD
+boost_spd 4C7 4CE
+boost_accuracy 4C8 4CF
+boost_evasion 4C9 4D0
+light_screen_start 4D1
+reflect_start 4D2
+light_screen_end 4D3
+reflect_end 4D4
+boost 4D5 4D9
+boost_again 4D7 4DA 4DB
+boost_multi 4D8
+sub_end 4DC 4DD
+trap_damage 4DE-4E0
+trap_start 4E1
+trap_end 4E2
+disable_start 4E3
+disable_end 4E4 4E5
+cant_slp 4E6-4E8
+cant_frz 4E9-4EB
+
+# Turn effects
+cant_par 4EC 4ED 4F2
+cant_again 4EE 4EF
+cant_both 4F0 4F1
+residual 4F3 4F4
+confusion_hit 4F5
+confusion_active 4F6-4F8
+cure_confusion 4F9
+explode 4FA
+transform 4FB
+sub_start 4FC
+fly 4FD
+fly_again 4FE 4FF
+dig 500
+dig_again 501 502
+rage 503
+charge 504 508
+bide_start 505
+bide_active 506
+bide_end 507
+mimic 509
+splash 50A 50B
+clear_stats 50C
+nightmare_start 50D
+nightmare_damage 50E 50F
+encore_start 510
+encore_end 511
+pain_split 512
+flinch 513
+heal_bell 514
+cure_team 515
+trapped 516 517
+boost_all 518
+item_stolen 519
+curse_start 51A
+curse_damage 51B 51C
+curse_boost 51D
+belly_drum 51E
+
+# Weather
+rain_start 4A2 4A3 51F 520
+rain_continues 521 522
+rain_end 4A8 523
+sun_start 4A6 4A7 524
+sun_continues 525 527
+sun_end 4AA 526
+sand_start 4A4 4A5 528
+sand_continues 529 52C
+sand_damage 52A 52D
+sand_end 4A9 52B
+
+# Generation II effects
+copy_stats 52E
+type_change 52F
+perish_3 530
+perish_1 531
+perish_0 532
+perish_switch 533
+safeguard_start 536
+safeguard_block 537
+safeguard_end 538
+endure_start 539 53A
+endured_hit 53B 53C
+survived 549
+lock_on 53D 53E
+spikes 53F
+protect 540
+attract 541-543
+future_start 544
+future_hit 545
+destiny_start 546
+ko_together 420 547
+foresight 548
+switch_flee 54A 54C
+switch_blown 54B
+present_fail 54F
+spin_seed 550
+spin_spikes 551
+whirlpool 552
+pp_drained 553
+present_heal 554
+no_moves 561
+no_pp 562
+sketch 563
+mist 564
+swagger 566
+
+# Items
+item_heal 534
+item_cure 535
+item_used 54D
+item_pp 54E
+item_psncureberry 555
+item_przcureberry 556
+item_burntberry 557
+item_iceberry 558
+item_bitterberry 559
+item_mintberry 55A
+item_miracleberry 55B
+item_berryjuice 55C
+item_berry 55D
+item_goldberry 55E
+item_mysteryberry 55F
+item_leftovers 560
+item_protect 565
+
+# Clock
+time_plenty 567
+time_half 568
+time_almost 569
+time_out 56A

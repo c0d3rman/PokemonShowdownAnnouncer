@@ -1,35 +1,40 @@
 {
   "name": "Pokemon Showdown Announcer",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "manifest_version": 3,
-  "description": "Adds the Pokemon Stadium 2 announcer to Showdown",
+  "minimum_chrome_version": "111",
+  "description": "Hear the Pokémon Stadium 2 announcer call your Showdown battles. Adjust the voice from Showdown’s sound menu.",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
-  "permissions": [],
-  "web_accessible_resources": [
-    {
-      "resources": [ "inject.js" ],
-      "matches": [ "https://play.pokemonshowdown.com/*" ]
-    },
-    {
-      "resources": [ "assets/*" ],
-      "matches": [ "https://play.pokemonshowdown.com/*" ]
-    }
-  ],
+  "action": {
+    "default_title": "Announcer volume",
+    "default_popup": "settings.html"
+  },
+  "options_ui": {
+    "page": "settings.html",
+    "open_in_tab": true
+  },
+  "permissions": ["storage"],
   "content_scripts": [
     {
-      "matches": [
-        "https://play.pokemonshowdown.com/*"
-      ],
-      "js": [
-        "content_script.js"
-      ]
+      "matches": ["https://play.pokemonshowdown.com/*"],
+      "run_at": "document_start",
+      "js": ["settings.js", "player.js", "commentary.js", "content_script.js"]
+    },
+    {
+      "matches": ["https://play.pokemonshowdown.com/*"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "js": ["inject.js"]
     }
   ],
-  "background": {
-    "service_worker": "background.js"
-  }
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/*.wav", "assets_raw/*.wav", "assets/assetMap.json", "assets/levels.json"],
+      "matches": ["https://play.pokemonshowdown.com/*"]
+    }
+  ]
 }
